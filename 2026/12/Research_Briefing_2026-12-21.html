@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>科研技术晨间简报｜2026-12-21</title><style>body{margin:0;background:#f4f7fb;color:#183047;font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:32px auto;background:#fff;padding:clamp(18px,4vw,48px);box-shadow:0 4px 24px #17283b10}h1{font-size:clamp(26px,4vw,36px);line-height:1.35;color:#142e50}h2{border-left:5px solid #2877b8;padding-left:12px;margin-top:2em;color:#164a74}h3{color:#235679}a{color:#185ea1;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #d5e0e9;padding:9px 12px;text-align:left}th{background:#e8f1fa}tr:nth-child(even){background:#f8fafc}.table-wrap{overflow-x:auto}figure,.calculator{margin:20px 0;padding:16px;background:#f8fafc;border:1px solid #d5e0e9;border-radius:10px}svg{display:block;width:100%;max-width:700px;margin:auto;height:auto}figcaption,.note{color:#53677c;font-size:14px}.calculator label{display:block;margin:12px 0}.calculator input{display:block;width:100%;max-width:600px}.results{display:flex;gap:14px;flex-wrap:wrap}.results>div{flex:1;background:white;padding:14px;border:1px solid #d5e0e9}.results b{font-size:26px;color:#0d9488}.formula{text-align:center;background:#f1f5f9;padding:20px;font-size:24px}.frac{display:inline-flex;flex-direction:column;vertical-align:middle}.frac span:first-child{border-bottom:1px solid}hr{border:0;border-top:1px solid #d5e0e9}@media print{body{background:white}main{box-shadow:none;margin:0;padding:0}}</style></head><body><main><h1>科研技术晨间简报｜2026-12-21（周一）</h1>
+<p><strong>增量基线：</strong>2026年12月20日完整晨报，已成功从 GitHub 仓库读取。</p>
+<p><strong>计划检索截止：</strong>2026年12月21日08:30（北京时间）。</p>
+<p><strong>本期重点：</strong>4H-SiC LGAD束流定时测试、混合像素探测器互连技术、前端电子学设计。</p>
+<h2>一、今日科研技术概览</h2>
+<p>本期公开资料检索已执行，尚未确认严格24小时增量窗口内，出现足以改变探测器电子学器件选型或DAQ系统架构的新成果。</p>
+<p>近期值得补充关注的是第六次DRD3固体探测器研发周中，碳化硅LGAD的SPS束流定时测试，以及小批量混合像素探测器的互连工艺研究。</p>
+<p>昨日已经报道的COFFEE2、LIGHT01、CASSIA、ATLAS ITk首个Stave安装、ALLEGRO ECAL、Timepix4气体电子输运测试平台及Codex代码更新，本期不再重复介绍。</p>
+<div class="table-wrap"><table><thead><tr><th>技术方向</th><th>本期关注内容</th><th>关注价值</th></tr></thead><tbody><tr><td>4H-SiC LGAD</td><td>SPS束流定时测试</td><td>高</td></tr><tr><td>Timepix4</td><td>束流径迹参考系统</td><td>高</td></tr><tr><td>混合像素探测器</td><td>小批量芯片互连工艺</td><td>高</td></tr><tr><td>FELIX</td><td>软件及固件发布状态</td><td>常规跟踪</td></tr><tr><td>FPGA</td><td>器件及开发工具更新</td><td>未确认新增</td></tr></tbody></table></div>
+<p>以下DRD3资料属于近期会议补查，不作为今日首次发布的科研成果。</p>
+<h2>二、4H-SiC LGAD：基于Timepix4径迹系统的束流定时测试</h2>
+<p><strong>重点关注</strong></p>
+<p><strong>报告名称：</strong>Testbeam Time Resolution of 4H-SiC LGADs with Timepix4 Tracking</p>
+<p><strong>报告日期：</strong>2026年12月17日。</p>
+<p><strong>报告人：</strong>Samuel Mico，捷克科学院。</p>
+<p><strong>合作单位：</strong>捷克研究团队、onsemi及DRD3 WG6相关合作单位。</p>
+<h3>2.1 主要研究内容</h3>
+<p>研究团队利用CERN SPS束流，对onsemi近期生产的4H-SiC LGAD开展时间性能表征。探测器采用50 μm外延层、3 × 3 mm² Pad结构，并比较不同增益层设计。</p>
+<p>此前相关SiC LGAD定时研究主要采用放射源或激光，本次研究进一步扩展到实际粒子束流测试环境。</p>
+<div class="table-wrap"><table><thead><tr><th>参数</th><th>已确认信息</th></tr></thead><tbody><tr><td>探测器材料</td><td>4H-SiC</td></tr><tr><td>探测器类型</td><td>LGAD</td></tr><tr><td>外延层厚度</td><td>50 μm</td></tr><tr><td>Pad尺寸</td><td>3 × 3 mm²</td></tr><tr><td>器件制造</td><td>onsemi</td></tr><tr><td>测试地点</td><td>CERN SPS</td></tr><tr><td>径迹参考</td><td>Timepix4</td></tr><tr><td>实测时间分辨率</td><td>尚未取得</td></tr><tr><td>前端放大器型号</td><td>尚未确认</td></tr><tr><td>波形数字化设备</td><td>尚未确认</td></tr></tbody></table></div>
+<h3>2.2 对读出电子学的意义</h3>
+<p>SiC材料具有较好的耐辐照、高温工作和快速电荷输运潜力，但相同沉积能量下产生的电荷通常少于硅探测器。</p>
+<p>采用内部雪崩倍增结构，可以提高前端电子学接收到的信号幅度，改善信噪比及定时性能。</p>
+<p>对于这类探测器，尤其值得研究：</p>
+<ul><li>前端放大器输入电容及噪声匹配；</li><li>增益层设计对信号上升沿的影响；</li><li>不同偏置电压下的定时性能；</li><li>辐照前后内部增益及漏电流变化；</li><li>束流测试中的参考时间精度及时间游走修正。</li></ul>
+<h3>2.3 束流测试系统参考结构</h3>
+<p>以下为根据研究目标整理的通用测试架构，并非报告中的实际接线图。</p>
+<figure><svg viewBox="0 0 340 265" width="100%">
+    <rect x="95" y="5" width="150" height="32" rx="5" fill="#64748b" fill-opacity=".15" stroke="#64748b"/>
+    <text x="170" y="25" text-anchor="middle" font-size="12" fill="currentColor">SPS 粒子束流</text>
+    <path d="M170 37 V50 H80 V65 M170 50 H260 V65" stroke="currentColor" fill="none" stroke-opacity=".6"/>
+    <rect x="10" y="65" width="140" height="40" rx="5" fill="#0d9488" fill-opacity=".12" stroke="#0d9488"/>
+    <text x="80" y="82" font-size="12" text-anchor="middle" fill="currentColor">Timepix4 Telescope</text>
+    <text x="80" y="96" font-size="10" text-anchor="middle" fill="currentColor">径迹及位置参考</text>
+    <rect x="190" y="65" width="140" height="40" rx="5" fill="#2563eb" fill-opacity=".12" stroke="#2563eb"/>
+    <text x="260" y="82" font-size="12" text-anchor="middle" fill="currentColor">4H-SiC LGAD</text>
+    <text x="260" y="96" font-size="10" text-anchor="middle" fill="currentColor">被测探测器 DUT</text>
+    <path d="M80 105 V120 M260 105 V120" stroke="currentColor" stroke-opacity=".6"/>
+    <rect x="10" y="120" width="140" height="36" rx="5" stroke="#64748b" fill="#64748b" fill-opacity=".08"/>
+    <text x="80" y="142" text-anchor="middle" font-size="11" fill="currentColor">径迹重建与事件匹配</text>
+    <rect x="190" y="120" width="140" height="36" rx="5" stroke="#64748b" fill="#64748b" fill-opacity=".08"/>
+    <text x="260" y="142" text-anchor="middle" font-size="11" fill="currentColor">快速前放与波形采集</text>
+    <path d="M80 156 V174 H170 M260 156 V174 H170 V190" stroke="currentColor" stroke-opacity=".6" fill="none"/>
+    <rect x="90" y="190" width="160" height="32" rx="5" fill="#64748b" fill-opacity=".12" stroke="#64748b"/>
+    <text x="170" y="210" font-size="12" text-anchor="middle" fill="currentColor">事件关联与参考时间校正</text>
+    <path d="M170 222 V234" stroke="currentColor"/>
+    <rect x="90" y="234" width="160" height="28" rx="5" fill="#0d9488" fill-opacity=".15" stroke="#0d9488"/>
+    <text x="170" y="252" font-size="12" text-anchor="middle" fill="currentColor">时间分辨率与效率分析</text>
+  </svg>
+  <figcaption>参考架构。独立高精度时间参考及同步方式仍需从原始报告中核实，不能直接认为Timepix4提供了皮秒级时间参考。</figcaption>
+</figure>
+<p><strong>关注价值：高。</strong> 建议取得完整讲稿后，将该研究与传统Si-LGAD、LIGHT01、ALTIROC及其他高精度定时电子学方案进行比较。</p>
+<p>原始资料：<a href="https://indico.cern.ch/event/1646883/contributions/7400117/">CERN Indico — Testbeam Time Resolution of 4H-SiC LGADs with Timepix4 Tracking</a></p>
+<h2>三、专题工程分析：SiC LGAD前端定时精度</h2>
+<p>以下为独立工程分析，不是上述报告的实测结果。</p>
+<h3>3.1 前沿定时的基本限制</h3>
+<p>对于前沿甄别器，噪声引起的时间抖动近似为：</p>
+<div class="formula">σ<sub>t</sub> ≈ <span class="frac"><span>σ<sub>V</sub></span><span>dV/dt</span></span></div>
+<p>其中：</p>
+<ul><li>σᵥ：甄别器输入端的RMS电压噪声；</li><li>dV/dt：信号在阈值交叉位置的变化斜率；</li><li>σₜ：噪声引起的时间抖动。</li></ul>
+<p>对于SiC LGAD，内部增益的主要作用之一就是提高信号斜率，从而降低前端电子学时间抖动。</p>
+<h3>3.2 前端电子学定时精度计算器</h3>
+<section class="calculator"><h4>前端电子学定时精度计算器</h4><div class="results"><div>模拟前端时间抖动<br><b id="jitter">5.00 ps</b></div><div>含理想TDC量化误差<br><b id="combined">5.77 ps</b></div></div><label>前端RMS噪声：<output id="nv">0.50</output> mV<input id="noise" type="range" min="0.1" max="3" step="0.1" value=".5"></label><label>阈值交叉处信号斜率：<output id="sv">100</output> mV/ns<input id="slew" type="range" min="10" max="500" step="10" value="100"></label><label>TDC量化步长：<output id="bv">10</output> ps<input id="bin" type="range" min="1" max="50" value="10"></label><p class="note">假设模拟噪声与理想均匀量化误差相互独立，不包含传感器本征涨落、时钟抖动、时间游走及TDC非线性。</p></section>
+<h3>3.3 实现2 ps前端时间抖动的条件</h3>
+<div class="table-wrap"><table><thead><tr><th>前端RMS噪声</th><th>所需最小信号斜率</th></tr></thead><tbody><tr><td>0.1 mV</td><td>50 mV/ns</td></tr><tr><td>0.2 mV</td><td>100 mV/ns</td></tr><tr><td>0.5 mV</td><td>250 mV/ns</td></tr><tr><td>1.0 mV</td><td>500 mV/ns</td></tr><tr><td>2.0 mV</td><td>1000 mV/ns</td></tr></tbody></table></div>
+<figure><svg viewBox="0 0 640 280" role="img" aria-label="实现2 ps抖动所需斜率与噪声的线性关系"><path d="M75 15V220H620" fill="none" stroke="#64748b"/><g stroke="#cbd5e1"><path d="M75 220H620"/><path d="M75 170H620"/><path d="M75 120H620"/><path d="M75 70H620"/><path d="M75 20H620"/></g><g font-size="12" fill="#334155"><text x="65" y="224" text-anchor="end">0</text><text x="65" y="174" text-anchor="end">250</text><text x="65" y="124" text-anchor="end">500</text><text x="65" y="74" text-anchor="end">750</text><text x="65" y="24" text-anchor="end">1000</text><text x="75" y="240" text-anchor="middle">0</text><text x="205" y="240" text-anchor="middle">0.5</text><text x="335" y="240" text-anchor="middle">1</text><text x="465" y="240" text-anchor="middle">1.5</text><text x="595" y="240" text-anchor="middle">2</text><text x="350" y="270" text-anchor="middle">前端RMS噪声 (mV)</text><text x="80" y="12">所需斜率 (mV/ns)</text></g><path d="M101 210L127 200L205 170L335 120L595 20" fill="none" stroke="#2563eb" stroke-width="3"/><circle cx="101" cy="210" r="5" fill="#2563eb"/><circle cx="127" cy="200" r="5" fill="#2563eb"/><circle cx="205" cy="170" r="5" fill="#2563eb"/><circle cx="335" cy="120" r="5" fill="#2563eb"/><circle cx="595" cy="20" r="5" fill="#2563eb"/></svg><figcaption>实现2 ps抖动所需斜率</figcaption></figure>
+<p>这说明，对于130 nm或180 nm CMOS定时ASIC，工艺节点并不是决定时间精度的唯一因素。输入信号幅度、信号斜率、前端带宽、输入电容以及电路噪声同样重要。</p>
+<p>需要严格区分：</p>
+<div class="table-wrap"><table><thead><tr><th>指标</th><th>物理含义</th></tr></thead><tbody><tr><td>甄别器时间抖动</td><td>模拟前端的随机定时误差</td></tr><tr><td>TDC Bin Size</td><td>TDC的名义量化步长</td></tr><tr><td>TDC时间精度</td><td>包含量化、非线性等因素的测量误差</td></tr><tr><td>ASIC联合定时精度</td><td>模拟前端与数字时间测量的综合性能</td></tr><tr><td>探测器时间分辨率</td><td>包含传感器及完整读出系统的综合性能</td></tr></tbody></table></div>
+<p>实现2 ps甄别器时间抖动，不等于整个粒子探测器系统可以实现2 ps时间分辨率。</p>
+<h2>四、混合像素探测器：小批量芯片互连技术</h2>
+<p><strong>报告名称：</strong>Updates on In-House Single-Die Hybridisation Techniques for Hybrid Pixel Detectors</p>
+<p><strong>报告日期：</strong>2026年12月18日。</p>
+<p><strong>报告人：</strong>Eushra Tazrian Shaheen，慕尼黑工业大学。</p>
+<p><strong>来源：</strong>CERN DRD3 WG7。</p>
+<h3>4.1 研究背景</h3>
+<p>混合像素探测器需要将独立制造的传感器芯片与读出ASIC进行高密度电气互连。</p>
+<p>对于科研单位自行设计的ASIC，特别是MPW流片后的小批量芯片，工业晶圆级互连工艺的成本和加工周期可能成为限制原型研发效率的重要因素。</p>
+<p>本次报告关注科研机构内部开展单颗芯片混合集成的技术进展。同期WG7会议还涉及铟凸点低温键合、ACF/ACP辐照测试及FBK三维集成研究。</p>
+<h3>4.2 不同互连技术的工程比较</h3>
+<p>以下为一般工程特性比较，并非本次报告给出的实测性能。</p>
+<div class="table-wrap"><table><thead><tr><th>互连技术</th><th>主要优势</th><th>主要限制</th></tr></thead><tbody><tr><td>Wire Bonding</td><td>成熟、适合原型</td><td>高密度面阵列互连困难</td></tr><tr><td>焊料Bump Bonding</td><td>成熟的像素面阵列连接</td><td>工艺温度、加工成本</td></tr><tr><td>铟凸点键合</td><td>低温连接潜力</td><td>表面处理及压力控制</td></tr><tr><td>ACF/ACP</td><td>小批量低温互连潜力</td><td>接触可靠性及辐照验证</td></tr><tr><td>Cu-Cu Hybrid Bonding</td><td>极高互连密度</td><td>工艺复杂、平整度要求高</td></tr></tbody></table></div>
+<figure><svg viewBox="0 0 340 170" role="img" aria-label="混合像素探测器互连结构原理示意"><rect x="15" y="25" width="140" height="35" rx="3" fill="#0d9488" fill-opacity=".2" stroke="#0d9488"/><text x="85" y="47" text-anchor="middle" font-size="12">Sensor</text><rect x="15" y="100" width="140" height="35" rx="3" fill="#2563eb" fill-opacity=".16" stroke="#2563eb"/><text x="85" y="122" text-anchor="middle" font-size="12">Readout ASIC</text><rect x="25" y="60" width="10" height="5" fill="#b08b43"/><rect x="25" y="95" width="10" height="5" fill="#b08b43"/><ellipse cx="30" cy="80" rx="6" ry="15" fill="#94a3b8" stroke="#64748b"/><rect x="47" y="60" width="10" height="5" fill="#b08b43"/><rect x="47" y="95" width="10" height="5" fill="#b08b43"/><ellipse cx="52" cy="80" rx="6" ry="15" fill="#94a3b8" stroke="#64748b"/><rect x="69" y="60" width="10" height="5" fill="#b08b43"/><rect x="69" y="95" width="10" height="5" fill="#b08b43"/><ellipse cx="74" cy="80" rx="6" ry="15" fill="#94a3b8" stroke="#64748b"/><rect x="91" y="60" width="10" height="5" fill="#b08b43"/><rect x="91" y="95" width="10" height="5" fill="#b08b43"/><ellipse cx="96" cy="80" rx="6" ry="15" fill="#94a3b8" stroke="#64748b"/><rect x="113" y="60" width="10" height="5" fill="#b08b43"/><rect x="113" y="95" width="10" height="5" fill="#b08b43"/><ellipse cx="118" cy="80" rx="6" ry="15" fill="#94a3b8" stroke="#64748b"/><rect x="135" y="60" width="10" height="5" fill="#b08b43"/><rect x="135" y="95" width="10" height="5" fill="#b08b43"/><ellipse cx="140" cy="80" rx="6" ry="15" fill="#94a3b8" stroke="#64748b"/><text x="85" y="154" text-anchor="middle" font-size="10">Bump Bonding</text><rect x="185" y="25" width="140" height="35" rx="3" fill="#0d9488" fill-opacity=".2" stroke="#0d9488"/><text x="255" y="47" text-anchor="middle" font-size="12">Sensor</text><rect x="185" y="100" width="140" height="35" rx="3" fill="#2563eb" fill-opacity=".16" stroke="#2563eb"/><text x="255" y="122" text-anchor="middle" font-size="12">Readout ASIC</text><rect x="195" y="60" width="10" height="5" fill="#b08b43"/><rect x="195" y="95" width="10" height="5" fill="#b08b43"/><rect x="197" y="65" width="6" height="30" fill="#b08b43"/><rect x="217" y="60" width="10" height="5" fill="#b08b43"/><rect x="217" y="95" width="10" height="5" fill="#b08b43"/><rect x="219" y="65" width="6" height="30" fill="#b08b43"/><rect x="239" y="60" width="10" height="5" fill="#b08b43"/><rect x="239" y="95" width="10" height="5" fill="#b08b43"/><rect x="241" y="65" width="6" height="30" fill="#b08b43"/><rect x="261" y="60" width="10" height="5" fill="#b08b43"/><rect x="261" y="95" width="10" height="5" fill="#b08b43"/><rect x="263" y="65" width="6" height="30" fill="#b08b43"/><rect x="283" y="60" width="10" height="5" fill="#b08b43"/><rect x="283" y="95" width="10" height="5" fill="#b08b43"/><rect x="285" y="65" width="6" height="30" fill="#b08b43"/><rect x="305" y="60" width="10" height="5" fill="#b08b43"/><rect x="305" y="95" width="10" height="5" fill="#b08b43"/><rect x="307" y="65" width="6" height="30" fill="#b08b43"/><text x="255" y="154" text-anchor="middle" font-size="10">导电介质互连（概念）</text><rect x="185" y="65" width="140" height="30" fill="#64748b" fill-opacity=".1" stroke="#94a3b8" stroke-dasharray="3 3"/></svg><figcaption>混合像素探测器互连结构原理示意，非实际工艺尺寸。</figcaption></figure>
+<h3>4.3 对高校ASIC研发的参考价值</h3>
+<p>对于高校自行开展的小批量ASIC设计，值得建立从裸片测试到探测器集成的完整工艺能力，包括裸片探针测试、芯片贴装、精密对准、互连电阻测量、热循环和辐照后的可靠性验证。</p>
+<p>目前尚未取得该报告的具体互连间距、良率、设备型号及成本数据，不宜据此直接进行设备采购或工艺选型。</p>
+<p><strong>关注价值：高。</strong></p>
+<p>原始资料：<a href="https://indico.cern.ch/event/1646883/sessions/689331/">CERN DRD3 WG7 — Interconnections</a></p>
+<h2>五、FELIX及其他固定来源核验</h2>
+<p>本期重新取得了ATLAS FELIX官方项目主页。其列出的最近软件版本仍为2026年11月5日发布的5.4.1，未确认更晚的正式版本。</p>
+<p>官方项目资料继续将Phase-II FELIX的目标描述为1 MHz数据率下约5 TB/s的系统吞吐量。这属于既有设计目标，不是今日新增进展。</p>
+<p>原始来源：<a href="https://atlas-project-felix.web.cern.ch/atlas-project-felix/">ATLAS FELIX官方网站</a></p>
+<div class="table-wrap"><table><thead><tr><th>固定来源</th><th>本期核验状态</th></tr></thead><tbody><tr><td>CERN DRD3</td><td>取得SiC LGAD及互连技术报告摘要</td></tr><tr><td>CERN DRD1</td><td>取得会议索引，未确认新增</td></tr><tr><td>CERN DRD7</td><td>组合检索未确认新增</td></tr><tr><td>PS/SPS Users Meeting</td><td>独立核验未完成</td></tr><tr><td>TWEPP</td><td>独立核验未完成</td></tr><tr><td>EP-ESE</td><td>组合检索未确认新增</td></tr><tr><td>ATLAS</td><td>已报道资料去重</td></tr><tr><td>FELIX</td><td>官方主页已核验</td></tr><tr><td>SRS／VMM</td><td>未确认新增</td></tr><tr><td>INFN／NA60+／DiCE</td><td>独立核验未完成</td></tr><tr><td>IHEP／HERD／CEPC</td><td>独立核验未完成</td></tr><tr><td>BESIII／CSNS</td><td>独立核验未完成</td></tr><tr><td>AMD／Xilinx</td><td>未确认新器件或版本</td></tr><tr><td>ChatGPT／Codex</td><td>未取得有效新增版本证据</td></tr></tbody></table></div>
+<p>本期来源覆盖不完整，不能将未检索到有效更新理解为相关项目没有更新。</p>
+<h2>六、今日最值得深入阅读的3份资料</h2>
+<p><strong>1. Testbeam Time Resolution of 4H-SiC LGADs with Timepix4 Tracking</strong></p>
+<p>重点关注SiC LGAD束流定时结果、前端电子学及参考时间系统。</p>
+<p><a href="https://indico.cern.ch/event/1646883/contributions/7400117/">原始报告</a></p>
+<p><strong>2. DRD3 WG7 — Interconnections</strong></p>
+<p>重点关注单颗芯片互连、铟凸点键合、ACF/ACP及小批量ASIC集成技术。</p>
+<p><a href="https://indico.cern.ch/event/1646883/sessions/689331/">完整专题报告索引</a></p>
+<p><strong>3. DRD3 WG6 — Wide Bandgap Semiconductor Detectors</strong></p>
+<p>作为补充阅读，系统了解SiC、金刚石及其他宽禁带半导体探测器的发展方向。</p>
+<p><a href="https://indico.cern.ch/event/1646883/sessions/689330/">完整专题报告索引</a></p>
+<h2>七、简短技术趋势</h2>
+<p>近期固体探测器研发逐渐呈现出传感器、前端ASIC和先进封装协同设计的趋势。</p>
+<figure><svg viewBox="0 0 340 190" role="img" aria-label="探测器系统协同优化"><rect x="5" y="8" width="100" height="83" rx="6" fill="#0d9488" fill-opacity=".1" stroke="#0d9488"/><text x="55" y="29" font-size="13" font-weight="bold" text-anchor="middle">传感器</text><text x="55" y="50" font-size="11" text-anchor="middle">SiC / LGAD</text><text x="55" y="70" font-size="11" text-anchor="middle">内部电荷倍增</text><path d="M55 91 V110 L170 126" fill="none" stroke="#0d9488" stroke-width="1.5"/><rect x="120" y="8" width="100" height="83" rx="6" fill="#2563eb" fill-opacity=".1" stroke="#2563eb"/><text x="170" y="29" font-size="13" font-weight="bold" text-anchor="middle">前端ASIC</text><text x="170" y="50" font-size="11" text-anchor="middle">低噪声 / 定时</text><text x="170" y="70" font-size="11" text-anchor="middle">CSA / TDC</text><path d="M170 91 V110 L170 126" fill="none" stroke="#2563eb" stroke-width="1.5"/><rect x="235" y="8" width="100" height="83" rx="6" fill="#d97706" fill-opacity=".1" stroke="#d97706"/><text x="285" y="29" font-size="13" font-weight="bold" text-anchor="middle">先进封装</text><text x="285" y="50" font-size="11" text-anchor="middle">Hybridisation</text><text x="285" y="70" font-size="11" text-anchor="middle">低质量互连</text><path d="M285 91 V110 L170 126" fill="none" stroke="#d97706" stroke-width="1.5"/><rect x="65" y="126" width="210" height="53" rx="6" stroke="#64748b" fill="#64748b" fill-opacity=".1"/><text x="170" y="147" font-size="13" font-weight="bold" text-anchor="middle">探测器系统协同优化</text><text x="170" y="166" font-size="11" text-anchor="middle">时间精度 · 功耗 · 抗辐照 · 可靠性</text></svg></figure>
+<p>对于后续探测器电子学研究，建议不仅关注ASIC工艺节点及单项电路性能，也关注传感器信号特性、芯片互连寄生参数、封装可靠性及系统级定时误差预算。</p>
+<p>特别是皮秒级定时ASIC，需要从单独追求TDC Bin Size，转向完整信号链的时间精度优化。</p>
+<hr>
+<h2>八、今日交付状态</h2>
+<div class="table-wrap"><table><thead><tr><th>交付项目</th><th>状态</th></tr></thead><tbody><tr><td>Chat晨报正文</td><td>已完成</td></tr><tr><td>昨日GitHub归档基线读取</td><td>已成功</td></tr><tr><td>今日HTML附件</td><td>未完成写入</td></tr><tr><td>今日GitHub文件上传</td><td>未完成</td></tr><tr><td>GitHub归档首页更新</td><td>未完成</td></tr></tbody></table></div>
+<p>本次已经成功通过GitHub接口读取12月20日的完整HTML文件，但晨报任务未完成当日文件的实际写入及上传。</p>
+<p><strong>补生成记录（2026年12月21日）：</strong>根据定时任务已交付的正文重新构建 HTML，未重新检索。正文八章、公式、表格、原始资料链接均保留；原交互计算器与图形转换为独立 HTML 和 SVG。任务记录末尾交付状态说明被截断，以上如实保留已知状态，未补造缺失文字。</p></main><script>const q=id=>document.getElementById(id);function recalc(){const n=+q('noise').value,s=+q('slew').value,b=+q('bin').value,j=1000*n/s; q('nv').textContent=n.toFixed(2);q('sv').textContent=s;q('bv').textContent=b;q('jitter').textContent=j.toFixed(2)+' ps';q('combined').textContent=Math.hypot(j,b/Math.sqrt(12)).toFixed(2)+' ps'}for(const id of ['noise','slew','bin'])q(id).addEventListener('input',recalc);recalc();</script></body></html>
