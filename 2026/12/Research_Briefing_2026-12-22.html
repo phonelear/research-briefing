@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>科研技术晨报｜2026-12-22</title><style>body{margin:0;background:#f4f7fb;color:#183047;font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:32px auto;background:#fff;padding:clamp(18px,4vw,48px);box-shadow:0 4px 24px #17283b10}h1{font-size:clamp(26px,4vw,36px);line-height:1.35;color:#142e50}h2{border-left:5px solid #2877b8;padding-left:12px;margin-top:2em;color:#164a74}h3{color:#235679}a{color:#185ea1;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #d5e0e9;padding:9px 12px;text-align:left}th{background:#e8f1fa}tr:nth-child(even){background:#f8fafc}.table-wrap{overflow-x:auto}hr{border:0;border-top:1px solid #d5e0e9}@media print{body{background:white}main{box-shadow:none;margin:0;padding:0}}</style></head><body><main><h1>科研技术晨报｜2026-12-22（周二）</h1>
+<p><strong>增量基线：</strong>12月21日已补发晨报，已读取本地HTML并核对归档首页。</p>
+<p><strong>计划截止：</strong>北京时间08:30；本次检索在截止前约3分钟启动，末段未保证覆盖。</p>
+<h2>一、今日概览</h2>
+<p>严格增量窗口内确认一项软件预发布，尚未确认改变探测器硬件选型的新增成果。</p>
+<p>另补查AMD FPGA开发助手的近期更新；其发布日期早于严格窗口，不作为今日新增。昨日SiC LGAD及混合像素互连不再重复。</p>
+<h2>二、Codex CLI 0.180.0-alpha.14</h2>
+<p><strong>日期：</strong>2026年12月21日；<strong>来源：</strong>OpenAI GitHub Releases；<strong>性质：</strong>预发布。</p>
+<p>官方页面确认该版本及提交 <code>a82648f</code>，但没有具体功能变更清单。因此只能确认发布状态变化，不能据此推断代码生成能力、FPGA支持或稳定性提升。</p>
+<p><strong>关注价值：低至中。</strong> 科研工程应固定已验证的工具版本，预发布版宜在独立测试工程验证，不直接替换生产环境。</p>
+<p><a href="https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14">原始发布页</a></p>
+<h2>三、AMD Ross FPGA开发助手：近期补查</h2>
+<p><strong>日期：</strong>2026年12月18日（2026.12.1）、19日（2026.12.2）；<strong>来源：</strong>AMD/Xilinx官方GitHub；不属于严格24小时新增，且尚未对全部历史晨报去重。</p>
+<p>12.1版扩充至101项公开技能，其中新增21项测试阶段技能。12.2版主要修复Vitis AI量化示例和安装流程，包括Ubuntu证书回退问题。此次补丁无需同步升级Vivado扩展及MCP服务器。</p>
+<div class="table-wrap"><table><thead><tr><th>组件</th><th>版本</th></tr></thead><tbody><tr><td>Ross Skills</td><td>2026.12.2</td></tr><tr><td>Vivado扩展、Vivado MCP</td><td>2026.12.1</td></tr><tr><td>ChipScope、XSDB、PDM MCP</td><td>2026.12.1</td></tr></tbody></table></div>
+<p><strong>关注价值：高。</strong> 建议用独立的FIFO、跨时钟域及高速链路测试工程评估自动化仿真、时序检查和ILA调试流程。工具辅助不能替代静态时序分析、CDC检查及板级验证。以上是工程建议，不是AMD实测结果。</p>
+<p><a href="https://github.com/Xilinx/ross-ai-assistant/releases">官方版本说明</a>；<a href="https://github.com/Xilinx/ross-ai-assistant">工程仓库</a></p>
+<h2>四、固定来源核验</h2>
+<div class="table-wrap"><table><thead><tr><th>方向</th><th>本次结果</th></tr></thead><tbody><tr><td>DRD1、DRD3、DRD7、EP-ESE</td><td>检索到既有会议，未确认新增</td></tr><tr><td>PS/SPS Users Meeting、TWEPP</td><td>检索未取得窗口内有效更新，未逐项核对附件</td></tr><tr><td>ATLAS FELIX</td><td>官方主页仍列5.4.1（11月5日）</td></tr><tr><td>INFN / NA60+ / DiCE</td><td>项目主页未提供窗口内新增工程节点</td></tr><tr><td>IHEP / HERD / CEPC / BESIII / CSNS</td><td>组合检索未确认新增电子学成果，未逐项目独立核验</td></tr><tr><td>SRS / VMM、ASIC、高速传输、弱信号</td><td>组合检索未确认新增</td></tr></tbody></table></div>
+<p>原始入口：<a href="https://indico.cern.ch/event/1733613/">DRD1</a>、<a href="https://indico.cern.ch/event/1646883/">DRD3</a>、<a href="https://indico.cern.ch/event/1516896/">DRD7</a>、<a href="https://indico.cern.ch/event/1724632/">EP-ESE</a>、<a href="https://indico.cern.ch/e/twepp26">TWEPP</a>、<a href="https://atlas-project-felix.web.cern.ch/atlas-project-felix/">FELIX</a>、<a href="https://na60plus.ca.infn.it/">NA60+/DiCE</a>、<a href="https://english.ihep.cas.cn/bes/index.html">BESIII</a>。</p>
+<p>搜索索引日期不等于材料发布日期；未发现不代表没有更新。</p>
+<h2>五、今日最值得深入阅读的资料</h2>
+<ol><li><a href="https://github.com/Xilinx/ross-ai-assistant/releases">Ross版本说明</a>：版本兼容及安装修复。</li><li><a href="https://github.com/Xilinx/ross-ai-assistant">Ross工程仓库</a>：FPGA开发流程集成。</li><li>暂缺第三份独立且有足够新增技术内容的资料，不凑数。</li></ol>
+<h2>六、技术趋势</h2>
+<p>FPGA研发助手正向工具链调用和硬件调试扩展。对于探测器DAQ，优先验证可复现的仿真、时序约束、错误注入及链路测试流程，而非单纯比较生成代码速度。本期未取得新的探测器性能实测数据。</p>
+<hr>
+<h2>今日交付状态（补发记录）</h2>
+<p>定时任务已交付晨报正文，报告当时生成了HTML附件，但未完成GitHub上传及首页更新。补发时原附件未能在当前工作区或文件库找到，因此根据完整晨报正文重建UTF-8 HTML，保留六章、两张表格及全部明示科研资料链接，未重新检索或修改技术内容。</p>
+<p>本期检索覆盖深度未完全达到预定要求，不以旧资料凑足篇数。</p></main></body></html>
