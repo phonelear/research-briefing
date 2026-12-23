@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>科研技术晨间简报 2026-12-12</title><style>body{max-width:980px;margin:40px auto;padding:0 24px;font:16px/1.85 system-ui,sans-serif;color:#243447;background:#fff}h1{color:#163d59;border-bottom:3px solid #347a98;padding-bottom:16px}h2{color:#163d59;margin-top:36px;border-bottom:1px solid #ccdce5}h3{color:#34637a}table{border-collapse:collapse;width:100%;margin:20px 0;font-size:14px}td,th{border:1px solid #ccdce5;padding:9px;text-align:left}th{background:#e5eff5}tr:nth-child(even){background:#f6f9fb}a{color:#17678e;overflow-wrap:anywhere}</style></head><body><h1>科研技术晨间简报｜2026-12-12（周六）</h1>
+<p><strong>检索截止：</strong>2026年12月12日08:30（北京时间，CERN当地01:30 CET）。</p>
+<p><strong>增量基线：</strong>2026年12月11日完整晨报及HTML归档。</p>
+<p><strong>严格增量窗口：</strong>12月11日08:30—12月12日08:30。</p>
+<p><strong>本期重点：</strong>Codex正式版本更新、科研工程自动化验证、DRD1会议结束后的资料跟踪，以及下周DRD3研发会议的技术准备。</p>
+<h2>一、今日科研技术概览</h2>
+<p>本期确认Codex CLI发布0.177.0、0.176.1及0.177.1正式版本。其中0.177.0涉及工程指令加载、插件调用、任务状态保持和执行过程安全性等方面的改进。</p>
+<p>CERN第九次DRD1合作组会议已过计划结束时间，但尚未取得足够的新报告正文，暂不对会议技术成果作未经证实的判断。</p>
+<table><tr><th>技术方向</th><th>本期核验结果</th><th>关注价值</th></tr><tr><td>Codex CLI 0.177.0</td><td>正式版本及更新说明</td><td>高</td></tr><tr><td>Codex CLI 0.177.1</td><td>正式补丁版本</td><td>中</td></tr><tr><td>Codex CLI 0.176.1</td><td>旧版本分支补丁</td><td>中</td></tr><tr><td>DRD1</td><td>已过会议计划结束时间</td><td>高，待附件</td></tr><tr><td>DRD3</td><td>下周重点跟踪对象</td><td>高</td></tr><tr><td>ASIC、FPGA、Trigger/DAQ</td><td>尚未确认新的定量工程成果</td><td>待核验</td></tr></table>
+<p>本期不重复报道昨日的HGTD、ALTIROC和CAEN Digitizer 2.0技术成果。</p>
+<h2>二、Codex CLI：0.177系列正式发布</h2>
+<p><strong>发布日期：</strong>2026年12月11日。</p>
+<p><strong>来源：</strong>OpenAI Codex官方GitHub Releases及ChatGPT Learn更新日志。</p>
+<h3>2.1 版本更新情况</h3>
+<table><tr><th>版本</th><th>GitHub页面显示时间</th><th>Commit</th><th>类型</th></tr><tr><td>0.176.0</td><td>12月10日19:52</td><td>131c562</td><td>昨日已报道</td></tr><tr><td>0.177.0</td><td>12月11日00:32</td><td>bc9a4ef</td><td>正式版</td></tr><tr><td>0.176.1</td><td>12月11日04:46</td><td>75de2b3</td><td>补丁版</td></tr><tr><td>0.177.1</td><td>12月11日05:52</td><td>68bee04</td><td>正式补丁版</td></tr><tr><td>0.178.0-alpha.3</td><td>12月11日03:19</td><td>807beca</td><td>预览版</td></tr></table>
+<p>以上为GitHub页面显示时间，未统一核实时区。0.177.1发布资产具有明确的12月11日05:55 UTC时间记录，处于本期严格增量窗口内。其他版本的精确窗口归属仍需进一步核实。</p>
+<h3>2.2 0.177.0主要变化</h3>
+<p>与科研工程开发较为相关的更新包括：</p>
+<ul><li>云端任务支持查找和引用已安装的ChatGPT插件。</li><li>切换任务或会话时改善执行输出及编辑状态的保持。</li><li>工程指令加载允许更长的等待时间，降低复杂工程初始化时过早超时的可能性。</li><li>改善自动上下文压缩期间用户指令的传递。</li><li>修复部分任务恢复及执行元数据相关的安全问题。</li></ul>
+<p>上述内容来自官方更新日志。0.177.1及0.176.1目前取得的主要是版本记录和变更比较入口，尚未逐项核实其补丁内容。</p>
+<h3>2.3 对科研工程开发的实际意义</h3>
+<p>对于包含多个Verilog模块、约束文件、仿真脚本和板卡配置的FPGA工程，工程指令加载及长任务上下文保持具有实际意义。</p>
+<p>但这些功能改进不代表FPGA综合质量、时序收敛能力或ASIC设计能力本身得到提升。仍应通过独立测试验证。</p>
+<table><tr><th>工程类型</th><th>建议验证内容</th></tr><tr><td>Vivado FPGA工程</td><td>多文件修改、约束保持、仿真及综合</td></tr><tr><td>STM32工程</td><td>工程配置、编译、外设驱动</td></tr><tr><td>KiCad工程</td><td>文件结构、ERC、网络连接</td></tr><tr><td>DAQ软件</td><td>编译、单元测试、异常恢复</td></tr><tr><td>科研技术文档</td><td>正文完整性、图表、文件写入及回读</td></tr></table>
+<p><strong>关注价值：中高。</strong> 建议将0.177.1作为下一轮独立环境验证的候选版本，不必立即替换正在使用的稳定工程环境。</p>
+<p>原始资料：<a href="https://github.com/openai/codex/releases/tag/rust-v0.177.0">0.177.0正式版</a> · <a href="https://github.com/openai/codex/releases/tag/rust-v0.177.1">0.177.1正式版</a> · <a href="https://github.com/openai/codex/releases/tag/rust-v0.176.1">0.176.1补丁版</a> · <a href="https://learn.chatgpt.com/docs/changelog">官方更新日志</a>。</p>
+<h2>三、CERN DRD1：第九次合作组会议资料跟踪</h2>
+<p><strong>会议日期：</strong>2026年12月7—11日。</p>
+<p><strong>计划结束时间：</strong>12月11日14:00 CERN当地时间，即北京时间21:00。</p>
+<p>官方会议主页显示，最后一天安排了正在开展及近期批准的DRD1共同研发项目报告。此次会议覆盖气体探测器结构、应用、气体材料、电子学、生产技术及实验设施等八个工作组。</p>
+<p>本期未取得新的WG5电子学专题完整讲稿，也没有核实共同研发项目的具体新增工程指标。因此，仅记录会议计划结束这一时间节点，不将其作为新的技术成果。</p>
+<h3>3.1 后续重点提取的工程参数</h3>
+<table><tr><th>研究方向</th><th>优先提取参数</th><th>资料状态</th></tr><tr><td>SRS/VMM</td><td>FPGA型号、固件版本、数据格式、吞吐量</td><td>待获取</td></tr><tr><td>MPGD前端ASIC</td><td>ENC、输入电容、增益、成形时间</td><td>待获取</td></tr><tr><td>光学PICOSEC</td><td>SiPM读出、时间分辨率、光子统计</td><td>待获取</td></tr><tr><td>Timepix4</td><td>像素阈值、时间戳、数据率</td><td>待获取</td></tr><tr><td>GEM/Micromegas</td><td>增益、放电保护、信号形成</td><td>待获取</td></tr><tr><td>共同研发项目</td><td>合作单位、技术目标、实施计划</td><td>待获取</td></tr></table>
+<p><strong>关注价值：高。</strong> 后续重点从会议议程跟踪转向报告附件、实际测试结果和工程参数提取。</p>
+<p>原始入口：<a href="https://indico.cern.ch/event/1733613/">DRD1会议主页</a> · <a href="https://indico.cern.ch/event/1733613/sessions/684142/">WG5电子学专题</a> · <a href="https://indico.cern.ch/event/1733613/sessions/684137/">WG6生产技术专题</a>。</p>
+<h2>四、下周DRD3研发会议：工程参数提取准备</h2>
+<p>以下为基于昨日晨报已核验的12月14—18日DRD3研发会议安排开展的研究准备，不属于本期新增科研成果。</p>
+<p>结合本周FCFD、ALTIROC和智能像素前端ASIC的研究资料，建议下周建立统一的固体探测器及读出电子学参数对照表。</p>
+<table><tr><th>参数类别</th><th>LGAD</th><th>MAPS</th><th>HV-CMOS</th></tr><tr><td>探测器结构</td><td>雪崩增益层</td><td>单片有源像素</td><td>高压耗尽型单片像素</td></tr><tr><td>前端关注</td><td>高速低噪声放大</td><td>小信号低功耗放大</td><td>电荷收集及输入电容</td></tr><tr><td>定时关注</td><td>皮秒级定时</td><td>时间戳及读出延迟</td><td>漂移收集与定时</td></tr><tr><td>数据处理</td><td>ToA、ToT、电荷</td><td>像素Hit及聚类</td><td>Hit、时间及地址</td></tr><tr><td>辐照关注</td><td>增益退化</td><td>漏电流、噪声、阈值</td><td>耗尽区及收集效率</td></tr><tr><td>系统关注</td><td>时钟、TDC、标定</td><td>数据率、功耗密度</td><td>高压、隔离及集成</td></tr></table>
+<p>上述为一般性技术对照，不是下周会议公布的性能数据。</p>
+<p>原始入口：<a href="https://indico.cern.ch/event/1646883/overview">DRD3研发周</a>。</p>
+<h2>五、固定来源增量核验状态</h2>
+<table><tr><th>来源</th><th>本期状态</th></tr><tr><td>CERN DRD1</td><td>官方会议主页已复核</td></tr><tr><td>CERN DRD7</td><td>组合检索未取得有效新增报告</td></tr><tr><td>CERN DRD3</td><td>沿用昨日已核验的会议入口</td></tr><tr><td>PS/SPS Users Meeting</td><td>独立核验未完成</td></tr><tr><td>TWEPP</td><td>独立核验未完成</td></tr><tr><td>EP-ESE</td><td>独立核验未完成</td></tr><tr><td>ATLAS/FELIX</td><td>未确认新增工程成果</td></tr><tr><td>SRS/VMM</td><td>DRD1完整讲稿待获取</td></tr><tr><td>INFN、NA60+/DiCE</td><td>独立核验未完成</td></tr><tr><td>IHEP、HERD、CEPC、BESIII、CSNS</td><td>独立核验未完成</td></tr><tr><td>AMD/Xilinx</td><td>独立核验未完成</td></tr><tr><td>arXiv</td><td>组合检索未取得有效新增论文</td></tr><tr><td>Codex</td><td>已核验正式版本及主要更新说明</td></tr></table>
+<p>本期固定来源覆盖不完整，不能将未发现新增资料等同于没有技术进展。周末简报不为满足条目数量而重复收录历史论文。</p>
+<h2>六、今日最值得深入阅读的3份资料</h2>
+<p><strong>1. Codex CLI 0.177.0正式发布说明</strong></p>
+<p>重点关注长任务执行、工程指令加载和插件调用机制。</p>
+<p><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.0">官方发布记录</a>。</p>
+<p><strong>2. DRD1 WG5：Electronics for gaseous detectors</strong></p>
+<p>待获取完整讲稿，仍是近期气体探测器前端电子学研究的优先资料入口。</p>
+<p><a href="https://indico.cern.ch/event/1733613/sessions/684142/">专题入口</a>。</p>
+<p><strong>3. DRD3固体探测器研发周</strong></p>
+<p>提前准备LGAD、MAPS、HV-CMOS及相关前端ASIC的工程参数提取模板。</p>
+<p><a href="https://indico.cern.ch/event/1646883/overview">会议主页</a>。</p>
+<p>后两项属于待跟踪资料入口，并非今日新发表的完整技术报告。</p>
+<h2>七、简短技术趋势</h2>
+<p>本期尚无足够的新探测器实验数据改变昨日的技术趋势判断。</p>
+<p>科研工具方面，长任务执行、工程状态保持及自动验证能力值得持续关注。对于FPGA、ASIC和DAQ研发，仍应坚持将自动生成与独立仿真、综合、实测及版本管理相结合。</p>
+<p>下周重点研究方向保持为：</p>
+<table><tr><th>优先级</th><th>研究专题</th></tr><tr><td>P1</td><td>ALTIROC与FCFD高精度定时ASIC对照</td></tr><tr><td>P1</td><td>DRD1电子学报告及SRS/VMM技术进展</td></tr><tr><td>P1</td><td>DRD3固体探测器研发及读出ASIC</td></tr><tr><td>P2</td><td>高速ADC—FPGA—DDR4—10 GbE连续读出</td></tr><tr><td>P2</td><td>智能前端ASIC的FPGA验证</td></tr></table>
+<p>本期为周末低更新量、部分来源核验简报，未达到预期10–15分钟阅读量。保留昨日已报道项目及本期新增版本记录，后续继续增量核验。</p></body></html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>科研技术晨间简报｜2026-12-18</title><style>*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#25354a;font-family:system-ui,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:16px;line-height:1.78}main{max-width:1050px;margin:28px auto;background:white;padding:42px 48px;border:1px solid #dce5ed;border-radius:12px}h1{color:#123b5c;font-size:30px;line-height:1.35;margin:0 0 22px;padding-bottom:18px;border-bottom:3px solid #1686a0}h2{color:#123b5c;font-size:23px;margin:36px 0 15px;border-left:5px solid #1686a0;padding-left:12px}h3{color:#245570;font-size:19px;margin:24px 0 9px}p{margin:12px 0}table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}th,td{border:1px solid #d5e0e8;padding:10px 12px;text-align:left;vertical-align:top}th{background:#e9f2f7;color:#173b52}tr:nth-child(even){background:#f8fafc}a{color:#096a93}code{background:#eaf1f5;padding:2px 4px;border-radius:4px}.formula{text-align:center;background:#f3f7fa;border-radius:6px;padding:14px;font-family:Cambria,serif;font-size:20px}.panel,figure{background:#f6fafc;border:1px solid #dbe5ee;border-radius:8px;padding:18px;margin:18px 0}figure svg{display:block;max-width:100%;height:auto;margin:auto}figcaption{font-size:14px;color:#52667b;margin-top:10px}.barrow{display:grid;grid-template-columns:125px 1fr 110px;gap:10px;align-items:center;margin:10px 0}.bar{height:20px;background:#e0e9ef;border-radius:4px;overflow:hidden}.bar i{height:100%;display:block;background:#548eaf}.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}.controls label{display:block}input,select{font:inherit;width:100%;padding:6px;border:1px solid #aebfcb;border-radius:4px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.metrics div{padding:12px;background:white;border:1px solid #d0dde5;border-radius:5px}.metrics b{display:block;font-size:20px;color:#16546b}.note{color:#52667b;font-size:14px}.historical{background:#fff8e7;border:1px solid #e5d3aa;padding:12px 16px;border-radius:6px}.flow{display:grid;gap:5px;max-width:480px;margin:auto;text-align:center}.flow div{border:1px solid #6b9bab;background:#eaf5f8;padding:10px;border-radius:5px}.flow b{color:#245570}@media(max-width:700px){main{margin:0;padding:20px;border:0;border-radius:0}table{font-size:13px}th,td{padding:7px}.controls,.metrics{grid-template-columns:1fr}.barrow{grid-template-columns:92px 1fr 90px}}@media print{body{background:white}main{padding:0;margin:0;border:0;max-width:none}h2,h3{break-after:avoid}table,figure,.panel{break-inside:avoid}}</style></head><body><main><h1>科研技术晨间简报｜2026-12-18（周五）</h1>
+<p><strong>检索截止：</strong>2026年12月18日08:30（北京时间，CERN当地01:30 CET）。</p>
+<p><strong>增量基线：</strong>12月17日完整晨报正文。</p>
+<p><strong>严格增量窗口：</strong>12月17日08:30—12月18日08:30。</p>
+<p><strong>本期重点：</strong>CMS Phase-II FPGA实时径迹重建、Hough Transform与Kalman Filter硬件实现、DRD1气体探测器电子学资料补查、本周科研技术脉络与索引。</p>
+<h2>一、今日科研技术概览</h2>
+<p>本期最值得深入研究的是一篇关于CMS Phase-II一级触发系统的FPGA径迹重建论文。该研究在保持相近径迹重建性能的同时，将FPGA资源需求降低至此前方案的约七分之一，处理延迟降低33%。</p>
+<p>论文发表于12月1日，KIT机构知识库于12月16日发布出版社版本，属于近期新增可获取资料，而非今日首次发表的论文。</p>
+<p>另外，本期取得了DRD1部分专题报告的具体入口，涉及Timepix4与MPGD集成、电阻型Micromegas信号建模以及超高剂量率电离室仿真。</p>
+<table><thead><tr><th>技术方向</th><th>本期关注内容</th><th>关注价值</th></tr></thead><tbody><tr><td>CMS Phase-II</td><td>FPGA实时径迹重建</td><td>很高</td></tr><tr><td>FPGA算法实现</td><td>Hough Transform与Kalman Filter</td><td>很高</td></tr><tr><td>MPGD／Timepix4</td><td>DRD1集成研究报告索引</td><td>高</td></tr><tr><td>电阻型Micromegas</td><td>信号模型修正</td><td>高</td></tr><tr><td>电离室</td><td>空间电荷与复合效应仿真</td><td>高</td></tr><tr><td>Codex</td><td>0.179.0-alpha.5.2</td><td>低</td></tr><tr><td>CERN DRD3</td><td>完整技术报告仍待获取</td><td>高</td></tr></tbody></table>
+<p>本期将近期新增可获取资料、历史报告补查及严格窗口内的版本更新分别标记，不将其混为同一类科研成果。</p>
+<h2>二、CMS Phase-II：基于FPGA的低延迟径迹重建</h2>
+<p><strong>本期重点阅读</strong></p>
+<p><strong>论文名称：</strong>An FPGA-based Track Finder using Hough Transforms targeting CMS Phase-2 L1 Trigger Performance Goals at the High Luminosity LHC</p>
+<p><strong>作者：</strong>Thomas Schuh、Claire Shepherd-Themistocleous、Ian Tomalin、Matthias Norbert Balzer、Luis Eduardo Ardila-Perez、Marc Weber、Luigi Calligaris。</p>
+<p><strong>期刊：</strong>Journal of Instrumentation，21 (2026) P12017。</p>
+<p><strong>论文发布日期：</strong>2026年12月1日。</p>
+<p><strong>KIT出版社版本归档日期：</strong>2026年12月16日。</p>
+<p><strong>增量属性：</strong>近期归档资料补查，非今日首次发表。</p>
+<h3>2.1 主要研究进展</h3>
+<p>面向HL-LHC高亮度运行环境，CMS升级后的径迹探测器需要在极短时间内完成带电粒子径迹重建，并将重建结果提供给Level-1 Trigger。</p>
+<p>该研究采用全时间复用架构，将基于Hough Transform的径迹候选搜索与组合Kalman Filter拟合相结合。通过算法优化和采用性能更高的FPGA，实现了显著的资源与延迟改善。</p>
+<p>在平均每次束团交叉包含200次质子碰撞的条件下，该方案使用162颗FPGA，实现2.352 μs的径迹重建延迟。对于横动量大于3 GeV、赝快度位于−2.4至2.4范围内的径迹，重建效率达到94.1%。</p>
+<h3>2.2 主要工程指标</h3>
+<div class="metrics"><div>径迹重建延迟<b>2.352 μs</b>较此前方案降低33%</div><div>径迹重建效率<b>94.1%</b>指定动量及赝快度范围</div><div>FPGA数量<b>162</b>论文研究方案</div><div>FPGA资源需求<b>约 1/7</b>相对于此前研究方案</div></div>
+<table><thead><tr><th>参数</th><th>论文报告指标</th></tr></thead><tbody><tr><td>束团交叉间隔</td><td>25 ns</td></tr><tr><td>束团交叉频率</td><td>40 MHz</td></tr><tr><td>平均Pile-up</td><td>200</td></tr><tr><td>径迹重建设计延迟目标</td><td>4 μs</td></tr><tr><td>实际报告延迟</td><td>2.352 μs</td></tr><tr><td>重建效率</td><td>94.1%</td></tr><tr><td>效率统计横动量范围</td><td>大于3 GeV</td></tr><tr><td>赝快度范围</td><td>−2.4至2.4</td></tr><tr><td>FPGA数量</td><td>162</td></tr></tbody></table>
+<p>需要特别注意：该方案并不是CMS正式选定的基线径迹重建算法。其主要价值在于展示一种具有较高资源效率的实时硬件径迹重建方法。</p>
+<h3>2.3 延迟与资源改善</h3>
+<figure><h3>径迹重建延迟对比</h3><div class="barrow"><span>设计目标</span><div class="bar"><i style="width:100.0000%"></i></div><b>4.000 μs</b></div><div class="barrow"><span>此前研究（反推）</span><div class="bar"><i style="width:87.7500%"></i></div><b>3.510 μs</b></div><div class="barrow"><span>本次研究</span><div class="bar"><i style="width:58.8000%"></i></div><b>2.352 μs</b></div><figcaption></figcaption></figure>
+<figure><h3>归一化FPGA资源需求</h3><div class="barrow"><span>此前方案</span><div class="bar"><i style="width:100.0000%"></i></div><b>100.0 %</b></div><div class="barrow"><span>本次方案</span><div class="bar"><i style="width:14.3000%"></i></div><b>14.3 %</b></div><figcaption></figcaption></figure>
+<p>依据论文摘要报告的改善比例绘制。此前延迟为反推估算值，资源比例不是具体LUT、DSP或BRAM实测利用率。</p>
+<p><strong>关注价值：很高。</strong> 建议将该论文作为FPGA实时物理算法研究的重点参考，特别关注算法复杂度、并行流水线、资源利用率与系统延迟之间的关系。</p>
+<p>原始资料：<a href="https://doi.org/10.1088/1748-0221/21/12/P12017?utm_source=chatgpt.com">JINST论文 DOI</a> · <a href="https://publikationen.bibliothek.kit.edu/1000200751?utm_source=chatgpt.com">KIT开放获取全文入口</a> · <a href="https://doi.org/10.5445/IR/1000200751?utm_source=chatgpt.com">机构归档 DOI</a>。</p>
+<h2>三、专题工程分析：Hough Transform与Kalman Filter的FPGA实现</h2>
+<p>以下为结合本期论文开展的独立工程分析。示意架构及计算示例不代表论文中实际使用的全部硬件设计细节。</p>
+<h3>3.1 实时径迹重建的基本架构</h3>
+<figure><div class="flow"><div><b>探测器Hit</b><br>测量信号输入</div><span>↓</span><div><b>Hough Transform</b><br>参数空间投票、径迹候选搜索</div><span>↓</span><div><b>组合Kalman Filter</b><br>精细拟合及参数估计</div><span>↓</span><div><b>Level-1 Trigger</b><br>输出重建径迹</div></div><figcaption>Hough Transform与Kalman Filter实时径迹重建概念框图。</figcaption></figure>
+<p>Hough Transform主要解决如何从大量探测器Hit中寻找可能属于同一条径迹的信号；Kalman Filter则进一步利用测量误差和径迹传播模型，提高参数估计精度。</p>
+<p>两者组合的优势是先通过较适合并行计算的算法缩小候选范围，再执行计算复杂度更高的精细拟合。</p>
+<h3>3.2 Hough Transform的基本原理</h3>
+<p>以二维直线为简化示例：</p>
+<div class="formula">y = mx + b</div>
+<p>每个测量点在参数空间中对应：</p>
+<div class="formula">b = y<sub>i</sub> − mx<sub>i</sub></div>
+<p>如果多个测量点属于同一条直线，则它们在参数空间中的对应曲线会在相同位置附近相交。</p>
+<figure><svg viewBox="0 0 760 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="二维直线 Hough 变换：共线点在参数空间相交"><rect width="760" height="310" rx="8" fill="#fff"/><g stroke="#dce8ee" stroke-width="1"><path d="M80 52V244"/><path d="M140 52V244"/><path d="M200 52V244"/><path d="M260 52V244"/><path d="M440 52V244"/><path d="M500 52V244"/><path d="M560 52V244"/><path d="M620 52V244"/><path d="M680 52V244"/><path d="M50 76H320 M420 76H720"/><path d="M50 124H320 M420 124H720"/><path d="M50 172H320 M420 172H720"/><path d="M50 220H320 M420 220H720"/></g><g stroke="#475569" stroke-width="1.5"><path d="M50 46V244H320 M420 46V244H720" fill="none"/></g><g font-size="16" fill="#274b67"><text x="50" y="30">测量空间 (x, y)</text><text x="420" y="30">参数空间 (m, b)</text><text x="326" y="248">x</text><text x="36" y="48">y</text><text x="727" y="248">m</text><text x="405" y="48">b</text></g><path d="M50 228L320 93" stroke="#698fa9" stroke-width="3"/><g fill="#176c87"><circle cx="110" cy="198" r="6"/><circle cx="170" cy="168" r="6"/><circle cx="230" cy="138" r="6"/></g><path d="M440 100L680 196" stroke="#207e8c" stroke-width="3"/><path d="M440 52L680 244" stroke="#d18d35" stroke-width="3"/><path d="M480 52L640 244" stroke="#6478b0" stroke-width="3"/><circle cx="560" cy="148" r="7" fill="#123d58"/><g font-size="14" fill="#274b67"><text x="572" y="142">相交点</text><text x="95" y="278">y = mx + b</text><text x="471" y="278">b = yᵢ − mxᵢ</text></g></svg><figcaption>二维直线Hough变换原理示意。磁场中的带电粒子径迹需要采用相应的曲率及投影参数模型。</figcaption></figure>
+<p>对于FPGA实现，参数空间的离散化、并行投票以及多个计算单元之间的数据访问冲突，是影响资源利用率和处理速度的重要因素。</p>
+<h3>3.3 Kalman Filter的硬件实现</h3>
+<p>Kalman Filter的核心计算包括状态预测、协方差传播、测量残差计算和状态更新。</p>
+<table><thead><tr><th>运算环节</th><th>FPGA实现关注点</th></tr></thead><tbody><tr><td>状态预测</td><td>乘加运算、DSP流水线</td></tr><tr><td>协方差传播</td><td>矩阵运算、定点位宽</td></tr><tr><td>残差计算</td><td>数值范围、溢出处理</td></tr><tr><td>Kalman增益</td><td>除法、倒数近似或查找表</td></tr><tr><td>状态更新</td><td>并行乘加及数据依赖</td></tr><tr><td>候选筛选</td><td>比较器、排序及分支管理</td></tr></tbody></table>
+<p>对于实时触发系统，不能只关注浮点算法的重建精度，还需要建立定点量化误差与物理性能之间的对应关系。</p>
+<p>建议分别比较浮点参考算法、定点软件模型、RTL仿真及FPGA实际输出。</p>
+<h3>3.4 延迟预算分析</h3>
+<p>论文报告的2.352 μs重建延迟，相对于4 μs设计目标，具有：</p>
+<div class="formula">T<sub>margin</sub> = 4 − 2.352 = 1.648 μs</div>
+<p>即41.2%的理论延迟余量。</p>
+<p>但这一余量不能直接理解为完整Level-1 Trigger系统可任意使用的剩余时间，还需要明确论文延迟测量的起止边界，以及数据传输、同步、触发决策等环节是否已经包含在内。</p>
+<table><thead><tr><th>假设FPGA时钟频率</th><th>2.352 μs对应周期数</th></tr></thead><tbody><tr><td>125 MHz</td><td>294</td></tr><tr><td>200 MHz</td><td>470.4</td></tr><tr><td>250 MHz</td><td>588</td></tr><tr><td>320 MHz</td><td>752.64</td></tr><tr><td>400 MHz</td><td>940.8</td></tr></tbody></table>
+<p>以上为独立换算示例，不代表论文实际采用的FPGA工作频率。</p>
+<h3>3.5 时间复用与持续吞吐量</h3>
+<p>高能物理实验中的实时数据处理需要严格区分：</p>
+<ul><li>Latency：单个事件从输入到输出的处理时间。</li><li>Initiation Interval：处理流水线能够接收新事件的最小间隔。</li><li>Throughput：系统持续处理事件的能力。</li></ul>
+<p>即使单事件处理延迟达到2.352 μs，采用充分流水线化的计算架构，仍可能实现远小于该延迟的事件接收间隔。</p>
+<div class="panel"><h3>FPGA实时处理架构计算器</h3><div class="controls"><label>单事件处理延迟 <output id="latval">2.352 μs</output><input id="lat" type="range" min="0.1" max="10" step=".001" value="2.352"></label><label>FPGA工作时钟 <output id="clkval">250 MHz</output><input id="clk" type="range" min="50" max="500" step="1" value="250"></label><label>事件到达间隔<select id="arr"><option>25</option><option>50</option><option>100</option></select> ns</label><label>流水线启动间隔 <output id="iival">8 cycles</output><input id="ii" type="range" min="1" max="64" step="1" value="8"></label></div><div class="metrics"><div>处理延迟对应时钟周期<b id="cyc">588 cycles</b></div><div>单流水线理论吞吐量<b id="thr">31.25 MEvent/s</b></div><div>无流水线处理单元数量下限<b id="non">95</b></div><div>流水线并行数量下限<b id="par">2</b></div></div><p class="note">理想均匀负载模型，未考虑几何区域划分、数据传输、缓存、突发事件及处理资源冲突。不能用此计算器直接推导论文的162颗FPGA配置。</p></div><script>(()=>{const e=i=>document.getElementById(i);const n=i=>+e(i).value;const f=()=>{let l=n('lat'),c=n('clk'),a=n('arr'),i=n('ii');e('latval').value=l.toFixed(3)+' μs';e('clkval').value=c+' MHz';e('iival').value=i+' cycles';e('cyc').textContent=Math.round(l*c)+' cycles';e('thr').textContent=(c/i).toFixed(2)+' MEvent/s';e('non').textContent=Math.ceil(l*1000/a);e('par').textContent=Math.ceil(1000*i/(a*c));};['lat','clk','arr','ii'].forEach(i=>e(i).addEventListener('input',f));f();})();</script>
+<p>这类架构分析对于未来高计数率探测器、实时粒子鉴别、在线径迹重建及智能Trigger研究具有通用价值。</p>
+<h2>四、CERN DRD1：气体探测器及电子学资料补查</h2>
+<p>本期取得了第九次DRD1合作组会议部分专题的具体议程和报告入口。</p>
+<p><strong>会议日期：</strong>2026年12月7—11日。</p>
+<p><strong>资料属性：</strong>历史会议补查。附件实际上传时间尚未确认，不计入今日严格增量成果。</p>
+<h3>4.1 Timepix4与MPGD集成</h3>
+<p><strong>报告名称：</strong>Update on the Integration of Timepix4 with MPGDs。</p>
+<p><strong>报告日期：</strong>2026年12月7日。</p>
+<p><strong>报告人：</strong>David Jose Gaspar Marques、Eliska Jelinkova。</p>
+<p>同一专题还包含基于Timepix的GEM探测器、GEMPix4 X射线成像性能及GEMPix3 TPC更新报告。</p>
+<p>目前已核验具体报告名称及报告人，但尚未读取完整技术讲稿。</p>
+<p>建议后续重点研究Timepix4与气体探测器的电荷耦合、像素输入保护、放电耐受、时间戳、数据输出速率及读出板集成。</p>
+<p><strong>关注价值：高。</strong> 可作为传统条形读出MPGD与像素化ASIC读出方案的比较资料。</p>
+<p>原始来源：<a href="https://indico.cern.ch/event/1733613/sessions/684132/?utm_source=chatgpt.com">DRD1 WG1专题议程</a>。</p>
+<h3>4.2 电阻型Micromegas信号模型修正</h3>
+<p><strong>报告名称：</strong>First-order corrections to the signal model of resistive Micromegas detectors for the T2K High-Angle TPCs。</p>
+<p><strong>报告日期：</strong>2026年12月9日。</p>
+<p><strong>报告人：</strong>Pierre Boistier。</p>
+<p><strong>资料状态：</strong>官方报告页面已列出PDF附件 <code>20261209_boistier_drd1.pdf</code>，本期尚未读取附件全文。</p>
+<p>该专题对于MPGD前端电子学设计具有直接关联。电阻层引起的电荷扩散会影响相邻读出电极上的信号幅度、时间分布及有效信号持续时间。</p>
+<p>建议结合实际探测器结构，进一步研究信号模型对前端成形时间、采样频率、阈值及电荷重建的影响。</p>
+<p>上述为建议研究方向，并非对本次报告具体模型修正结果的总结。</p>
+<p>关注价值：高。</p>
+<p>原始来源：<a href="https://indico.cern.ch/event/1733613/contributions/7358489/?utm_source=chatgpt.com">CERN报告及PDF入口</a>。</p>
+<h3>4.3 超高剂量率电离室的空间电荷与复合效应</h3>
+<p><strong>报告名称：</strong>Charge Collection in Air-Vented Ionisation Chambers at Ultra-High Dose Rates: A Garfield++ Model with Space Charge and Recombination。</p>
+<p><strong>报告日期：</strong>2026年12月9日。</p>
+<p><strong>报告人：</strong>Pierre Gerard Ortega，Université Libre de Bruxelles。</p>
+<p>官方议程显示，该研究利用Garfield++研究通气式电离室在超高剂量率条件下的电荷收集问题，并考虑空间电荷与复合效应。</p>
+<p>对于PTW电离室及自研弱电流测量系统，这项研究具有参考价值。尤其需要区分电离室自身的电荷收集效率变化与后端TIA增益、积分时间、ADC动态范围等电子学误差。</p>
+<p>可采用以下关系建立初步测量模型：</p>
+<div class="formula">I<sub>meas</sub> = S<sub>I</sub> Ḋ η<sub>collection</sub> + I<sub>leak</sub></div>
+<p>其中，S<sub>I</sub> 为电离室的电流灵敏度系数，Ḋ 为剂量率，η<sub>collection</sub> 为电荷收集效率，I<sub>leak</sub> 为等效漏电流。</p>
+<p>在超高剂量率条件下，不能默认电荷收集效率始终为1。</p>
+<p><strong>关注价值：高。</strong> 建议作为电离室剂量率测量系统的补充研究资料，但尚不能将其结论直接应用于PTW 30011。</p>
+<p>原始来源：<a href="https://indico.cern.ch/event/1733613/sessions/684141/?utm_source=chatgpt.com">DRD1 WG4专题议程</a>。</p>
+<h2>五、Codex版本更新</h2>
+<p>本期GitHub发布列表出现两个此前未报道的版本记录。</p>
+<table><thead><tr><th>版本</th><th>页面显示发布时间</th><th>Commit</th></tr></thead><tbody><tr><td>0.179.0-alpha.5.1</td><td>12月17日02:05</td><td>57b32ed</td></tr><tr><td>0.179.0-alpha.5.2</td><td>12月17日19:41</td><td>30918a0</td></tr><tr><td>已核验正式版本</td><td>0.178.0，12月15日</td><td>—</td></tr></tbody></table>
+<p>由于尚未独立核实GitHub页面显示时间的具体时区，两个alpha版本暂不认定为严格窗口内的确定更新。</p>
+<p>目前未取得足够详细的功能变化说明，也没有证据表明这些版本能够解决近期科研晨报HTML附件下载异常。</p>
+<p><strong>关注价值：低。</strong> 暂不建议为此更换稳定科研工程开发环境。</p>
+<p>原始来源：<a href="https://github.com/openai/codex/releases?utm_source=chatgpt.com">Codex官方发布列表</a>。</p>
+<h2>六、固定来源增量核验状态</h2>
+<table><thead><tr><th>来源</th><th>本期核验结果</th></tr></thead><tbody><tr><td>CERN DRD3</td><td>已复核会议主页，Contribution List访问失败</td></tr><tr><td>CERN DRD1</td><td>取得WG1、WG4、WG6专题索引及部分报告入口</td></tr><tr><td>CERN DRD7</td><td>组合检索未取得有效新增报告</td></tr><tr><td>PS/SPS Users Meeting</td><td>组合检索未取得有效增量</td></tr><tr><td>TWEPP</td><td>未确认新增工程资料</td></tr><tr><td>EP-ESE</td><td>独立核验未完成</td></tr><tr><td>CMS Phase-II</td><td>取得FPGA径迹重建论文及开放获取入口</td></tr><tr><td>ATLAS／FELIX</td><td>独立核验未完成</td></tr><tr><td>SRS／VMM</td><td>新技术报告待获取</td></tr><tr><td>INFN／NA60+／DiCE</td><td>独立核验未完成</td></tr><tr><td>IHEP／HERD／CEPC／BESIII／CSNS</td><td>独立核验未完成</td></tr><tr><td>AMD／Xilinx</td><td>独立核验未完成</td></tr><tr><td>arXiv</td><td>未确认严格窗口内新增相关工程论文</td></tr><tr><td>Codex</td><td>已取得两个新alpha版本记录</td></tr></tbody></table>
+<p>DRD3本周会议预计于今日CERN当地15:00结束。详细报告列表本次访问未成功，LATRIC、HERIS及其他重点ASIC仍需继续核验。</p>
+<p>本期检索覆盖仍不完整，不能将未发现新增资料等同于相关项目没有更新。</p>
+<h2>七、本周技术脉络与索引（12月14—18日）</h2>
+<h3>7.1 本周重点研究方向</h3>
+<figure><div class="metrics"><div><b>高精度定时ASIC</b>PAIRS · LATRIC · HERIS</div><div><b>事件驱动低功耗TDC</b>功耗 · 带宽 · 缓存</div><div><b>FPGA实时物理算法</b>Hough Transform · Kalman Filter</div><div><b>科研工程自动化验证</b>Codex · RTL · cocotb · Vivado</div></div><figcaption>根据本周五期晨报整理的研究技术脉络，属于综合工程分析。</figcaption></figure>
+<p>本周科研技术内容主要集中在四个相互关联的方向：高精度定时ASIC、事件驱动低功耗TDC、FPGA实时物理算法以及科研工程自动化验证。</p>
+<h3>7.2 本周每日技术索引</h3>
+<table><thead><tr><th>日期</th><th>主要内容</th><th>资料性质</th></tr></thead><tbody><tr><td>12月14日</td><td>DRD3研发周、定时误差预算</td><td>会议跟踪、工程分析</td></tr><tr><td>12月15日</td><td>PAIRS、LATRIC、HERIS、事件驱动TDC</td><td>历史报告补查</td></tr><tr><td>12月16日</td><td>128通道ASIC功耗、带宽、FPGA缓存</td><td>工程计算</td></tr><tr><td>12月17日</td><td>Codex结构化日志、FPGA自动化验证</td><td>工具更新、工程方案</td></tr><tr><td>12月18日</td><td>CMS FPGA径迹重建、DRD1报告</td><td>论文归档及会议资料补查</td></tr></tbody></table>
+<h3>7.3 本周重点技术资料索引</h3>
+<table><thead><tr><th>资料</th><th>重点研究内容</th><th>原始入口</th></tr></thead><tbody><tr><td>CMS FPGA Track Finder</td><td>Hough Transform、Kalman Filter</td><td><a href="https://publikationen.bibliothek.kit.edu/1000200751?utm_source=chatgpt.com">论文全文</a></td></tr><tr><td>LATRIC0</td><td>55 nm低功耗定时ASIC</td><td><a href="https://indico.cern.ch/event/1502285/contributions/6554425/contribution.pdf?utm_source=chatgpt.com">TWEPP报告</a></td></tr><tr><td>AC-LGAD Timing Tracker</td><td>传感器与ASIC联合测试</td><td><a href="https://indico.cern.ch/event/1634258/contributions/7136737/?utm_source=chatgpt.com">DRD3报告</a></td></tr><tr><td>CEPC ASIC Developments</td><td>多通道ASIC内部架构</td><td><a href="https://indico.cern.ch/event/1598929/contributions/7014474/attachments/3251760/5803401/Report%20on%20some%20ASIC%20developments%20for%20CEPC.pdf?utm_source=chatgpt.com">原始PDF</a></td></tr><tr><td>DRD3第六次研发周</td><td>固体探测器与读出ASIC</td><td><a href="https://indico.cern.ch/event/1646883/?utm_source=chatgpt.com">会议主页</a></td></tr><tr><td>DRD1 WG1</td><td>MPGD、Timepix4</td><td><a href="https://indico.cern.ch/event/1733613/sessions/684132/?utm_source=chatgpt.com">专题议程</a></td></tr><tr><td>DRD1 WG4</td><td>气体探测器信号仿真</td><td><a href="https://indico.cern.ch/event/1733613/sessions/684141/?utm_source=chatgpt.com">专题议程</a></td></tr><tr><td>Codex 0.178.0</td><td>自动化执行及结构化日志</td><td><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0?utm_source=chatgpt.com">正式版本</a></td></tr></tbody></table>
+<h3>7.4 下周建议优先开展的研究</h3>
+<table><thead><tr><th>优先级</th><th>研究专题</th><th>建议形成的成果</th></tr></thead><tbody><tr><td>P1</td><td>CMS FPGA径迹重建</td><td>算法、资源、时序及系统架构分析</td></tr><tr><td>P1</td><td>LATRIC／ALTIROC／FCFD</td><td>定时ASIC工程参数对照表</td></tr><tr><td>P1</td><td>DRD3本周会议</td><td>原始讲稿及新增实测结果</td></tr><tr><td>P1</td><td>FPGA通用验证工程</td><td>RTL、cocotb、Vivado验证闭环</td></tr><tr><td>P2</td><td>Timepix4与MPGD</td><td>像素读出与传统条形读出对照</td></tr><tr><td>P2</td><td>电离室空间电荷效应</td><td>探测器响应与电子学误差分离</td></tr><tr><td>P2</td><td>HERIS</td><td>抗辐照SoC及前端智能处理</td></tr></tbody></table>
+<h2>八、今日最值得深入阅读的3份资料</h2>
+<p><strong>1. An FPGA-based Track Finder using Hough Transforms</strong></p>
+<p>本期首选。重点研究实时径迹重建、算法硬件化、FPGA资源优化及微秒级处理延迟。</p>
+<p><a href="https://publikationen.bibliothek.kit.edu/1000200751?utm_source=chatgpt.com">开放获取论文全文</a></p>
+<p><strong>2. First-order corrections to the signal model of resistive Micromegas detectors</strong></p>
+<p>重点研究电阻型Micromegas的信号形成与前端电子学之间的关系。</p>
+<p><a href="https://indico.cern.ch/event/1733613/contributions/7358489/?utm_source=chatgpt.com">CERN原始报告入口</a></p>
+<p><strong>3. DRD1 WG4：Detector physics, simulations, and software tools</strong></p>
+<p>重点关注Garfield++、超高剂量率电离室仿真、Magboltz++及µ-RWELL电子学集成。</p>
+<p><a href="https://indico.cern.ch/event/1733613/sessions/684141/?utm_source=chatgpt.com">CERN专题报告索引</a></p>
+<h2>九、简短技术趋势</h2>
+<p>本周值得关注的技术方向，是探测器电子学逐渐从单纯的信号测量向前端特征提取、实时物理计算和系统级数据处理扩展。</p>
+<table><thead><tr><th>技术层级</th><th>值得关注的发展方向</th></tr></thead><tbody><tr><td>模拟前端</td><td>高精度、低噪声、低功耗</td></tr><tr><td>TDC及ADC</td><td>事件驱动、按需工作</td></tr><tr><td>ASIC数字处理</td><td>局部特征提取、数据压缩</td></tr><tr><td>FPGA</td><td>实时物理算法、并行流水线</td></tr><tr><td>DAQ</td><td>持续读出、低延迟、可扩展</td></tr><tr><td>工程开发</td><td>自动化测试、定量验收、可重复性</td></tr></tbody></table>
+<p>尤其是本期CMS FPGA径迹重建研究表明，在高计数率实验中，算法优化与FPGA架构设计同等重要。单纯提高器件资源或工作频率，并不一定是改善系统性能的最有效途径。</p>
+<p>本期未确认严格24小时窗口内新发表的定量探测器电子学成果。CMS论文属于近期归档资料补查，DRD1属于历史会议资料补查，第三章属于独立工程分析。后续增量检索应避免将上述内容再次作为新增成果报道。</p>
+<section class="historical"><h3>今日HTML附件（原晨报交付记录）</h3><p>下载 Research_Briefing_2026-12-18.html（原下载入口已失效）</p><table><thead><tr><th>文件检查项目</th><th>结果</th></tr></thead><tbody><tr><td>实际文件写入及回读</td><td>成功</td></tr><tr><td>文件大小</td><td>7,752 字节</td></tr><tr><td>UTF-8编码</td><td>正常</td></tr><tr><td>正文章节</td><td>9章</td></tr><tr><td>表格</td><td>5张</td></tr><tr><td>SVG图形</td><td>1幅</td></tr><tr><td>可点击链接</td><td>15处</td></tr><tr><td>英文文件名</td><td>正常</td></tr></tbody></table><p><strong>交付不足：</strong>本次已实际生成可下载的HTML文件，但附件为简化归档，未完整复现聊天正文中的全部段落、表格、示意图及交互计算器，因此尚未达到原样完整归档的要求。</p><p>本期正文保留为下一期增量检索基线。未生成ZIP，未上传Google Drive，未修改原Work任务。</p><p><strong>补生成记录：</strong>2026年12月18日以原始晨报聊天正文重建完整HTML，保留九章、表格、公式及显式资料链接。图形及交互计算器按可见的原始内容等价重绘，ChatGPT专用引用卡片和原始图形样式未直接导出。未重新检索。</p></section></main></body></html>

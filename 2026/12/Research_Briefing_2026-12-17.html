@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>科研技术晨间简报｜2026-12-17</title><style>*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#25354a;font-family:system-ui,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:16px;line-height:1.78}main{max-width:1050px;margin:28px auto;background:white;padding:42px 48px;border:1px solid #dce5ed;border-radius:12px}h1{color:#123b5c;font-size:30px;line-height:1.35;margin:0 0 22px;padding-bottom:18px;border-bottom:3px solid #1686a0}h2{color:#123b5c;font-size:23px;margin:36px 0 15px;border-left:5px solid #1686a0;padding-left:12px}h3{color:#245570;font-size:19px;margin:24px 0 9px}p{margin:12px 0}table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}th,td{border:1px solid #d5e0e8;padding:10px 12px;text-align:left;vertical-align:top}th{background:#e9f2f7;color:#173b52}tr:nth-child(even){background:#f8fafc}a{color:#096a93}code{background:#eaf1f5;padding:2px 4px;border-radius:4px}.formula{text-align:center;background:#f3f7fa;border-radius:6px;padding:14px;font-family:Cambria,serif;font-size:20px}.panel,figure{background:#f6fafc;border:1px solid #dbe5ee;border-radius:8px;padding:18px;margin:18px 0}figure svg{display:block;max-width:100%;height:auto;margin:auto}figcaption{font-size:14px;color:#52667b;margin-top:10px}.barrow{display:grid;grid-template-columns:125px 1fr 110px;gap:10px;align-items:center;margin:10px 0}.bar{height:20px;background:#e0e9ef;border-radius:4px;overflow:hidden}.bar i{height:100%;display:block;background:#548eaf}.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}.controls label{display:block}input,select{font:inherit;width:100%;padding:6px;border:1px solid #aebfcb;border-radius:4px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.metrics div{padding:12px;background:white;border:1px solid #d0dde5;border-radius:5px}.metrics b{display:block;font-size:20px;color:#16546b}.note{color:#52667b;font-size:14px}.historical{background:#fff8e7;border:1px solid #e5d3aa;padding:12px 16px;border-radius:6px}.flow{display:grid;gap:5px;max-width:480px;margin:auto;text-align:center}.flow div{border:1px solid #6b9bab;background:#eaf5f8;padding:10px;border-radius:5px}.flow b{color:#245570}@media(max-width:700px){main{margin:0;padding:20px;border:0;border-radius:0}table{font-size:13px}th,td{padding:7px}.controls,.metrics{grid-template-columns:1fr}.barrow{grid-template-columns:92px 1fr 90px}}@media print{body{background:white}main{padding:0;margin:0;border:0;max-width:none}h2,h3{break-after:avoid}table,figure,.panel{break-inside:avoid}}</style></head><body><main><h1>科研技术晨间简报｜2026-12-17（周四）</h1>
+<p><strong>检索截止：</strong>2026年12月17日08:30（北京时间，CERN当地01:30 CET）。</p>
+<p><strong>增量基线：</strong>12月16日聊天正文。昨日HTML归档未能在本次执行环境中找到，因此以完整聊天正文作为增量判断依据。</p>
+<p><strong>严格增量窗口：</strong>12月16日08:30—12月17日08:30。</p>
+<p><strong>本期重点：</strong>Codex正式版本功能补查、自动化科研工程验证、DRD3固体探测器研发周跟踪。</p>
+<h2>一、今日科研技术概览</h2>
+<p>本期取得了Codex 0.178.0正式版本更加完整的官方发布说明。其中，结构化执行日志、子代理活动记录和长任务执行控制等功能，对于FPGA固件开发、自动化仿真和复杂科研软件工程具有实际参考价值。</p>
+<p>另外，确认出现0.179.0-alpha.5和0.180.0-alpha.2预览版本。</p>
+<table><thead><tr><th>技术方向</th><th>本期核验结果</th><th>关注价值</th></tr></thead><tbody><tr><td>Codex 0.178.0</td><td>补查正式版本详细功能</td><td>高</td></tr><tr><td>Codex 0.179.0-alpha.5</td><td>新预览版本记录</td><td>低</td></tr><tr><td>Codex 0.180.0-alpha.2</td><td>新预览版本记录</td><td>低</td></tr><tr><td>DRD3</td><td>官方会议概览已复核</td><td>高，待讲稿</td></tr><tr><td>ASIC／FPGA／DAQ</td><td>尚未确认新增定量工程成果</td><td>待核验</td></tr></tbody></table>
+<p>本期不重复报道LATRIC、HERIS及此前连续三期的定时ASIC工程计算。</p>
+<h2>二、Codex：科研工程自动化功能更新</h2>
+<p><strong>正式版本：</strong>0.178.0。</p>
+<p><strong>发布日期：</strong>2026年12月15日。</p>
+<p>Commit：<code>1009efd</code>。</p>
+<p><strong>增量属性：</strong>版本号昨日已报道，本期仅补充新核验的具体功能，不将其作为再次发布的新版本。</p>
+<h3>2.1 值得关注的功能变化</h3>
+<table><thead><tr><th>功能</th><th>工程应用价值</th></tr></thead><tbody><tr><td><code>codex exec --json</code></td><td>改善自动化执行过程的结构化记录</td></tr><tr><td>子代理活动记录</td><td>便于追踪多模块工程修改</td></tr><tr><td>警告与错误分类</td><td>便于自动化脚本判断任务状态</td></tr><tr><td><code>/goal</code></td><td>支持目标导向的复杂任务</td></tr><tr><td><code>/persistent</code></td><td>在支持的会话中控制持续执行模式</td></tr><tr><td>Windows Cloud chats</td><td>扩展Windows环境中的云端开发工作流</td></tr><tr><td><code>/status</code></td><td>在支持的服务商及网关中查看月度支出</td></tr></tbody></table>
+<p>官方发布说明明确指出，JSON执行输出增加了此前未充分记录的工具调用、钩子提示及子代理活动，并改善了警告与错误的区分。</p>
+<p>对于需要反复修改RTL代码、执行仿真、综合并检查时序报告的科研工程，这种结构化日志比单纯的自然语言执行总结更适合用于自动化验收。</p>
+<p><strong>关注价值：高。</strong> 重点不在于模型是否能够生成更多代码，而在于能否建立可追踪、可重复、可自动判定结果的工程开发流程。</p>
+<p>原始来源：<a href="https://github.com/openai/codex/releases">Codex GitHub Releases</a>。</p>
+<h3>2.2 新预览版本</h3>
+<table><thead><tr><th>版本</th><th>页面显示发布日期及时间</th><th>Commit</th></tr></thead><tbody><tr><td>0.179.0-alpha.5</td><td>12月16日02:26</td><td><code>31262d7</code></td></tr><tr><td>0.180.0-alpha.2</td><td>12月16日04:53</td><td><code>19289ab</code></td></tr></tbody></table>
+<p>页面显示时间的具体时区尚未独立核实，因此暂不将两个预览版本认定为严格24小时窗口内的确定更新。</p>
+<p>目前没有取得足够的功能变更说明，不建议仅根据版本号升级稳定科研开发环境。</p>
+<p>原始来源：<a href="https://github.com/openai/codex/releases">Codex GitHub Releases</a> · <a href="https://learn.chatgpt.com/docs/changelog?type=chatgpt-desktop-app">官方更新日志</a>。</p>
+<h2>三、专题工程分析：建立FPGA自动化开发与验证闭环</h2>
+<p>以下为结合本期Codex功能更新提出的独立工程方案，不属于新发表的科研成果。</p>
+<h3>3.1 推荐的工程工作流</h3>
+<p>对于探测器电子学中的FPGA固件开发，可以将AI辅助代码开发与传统EDA工具的确定性验证结合起来。</p>
+<figure><div class="flow"><div><b>工程需求与验收指标</b><br>固定接口、时钟与负载条件</div><span>↓</span><div><b>Codex + Git</b><br>RTL修改、测试与验证脚本</div><span>↓</span><div><b>静态检查与功能仿真</b><br>Verilator / cocotb / XSim</div><span>↓</span><div><b>综合、实现与时序检查</b><br>Vivado Tcl / WNS / TNS / 资源统计</div><span>↓</span><div><b>硬件验证</b><br>ILA / 测试信号 / 吞吐及错误统计</div><span>↓</span><div><b>结果归档与反馈</b><br>Python / JSON / Git；失败则修订并重新验证</div></div><figcaption>建议的FPGA自动化验证闭环，非Codex官方架构图。补生成时依据正文说明等价重绘。</figcaption></figure>
+<h3>3.2 建议采用的工具组合</h3>
+<table><thead><tr><th>工程环节</th><th>可选工具</th><th>主要输出</th></tr></thead><tbody><tr><td>RTL开发</td><td>Codex、Git</td><td>代码及修改记录</td></tr><tr><td>静态检查</td><td>Verilator</td><td>Lint报告</td></tr><tr><td>功能仿真</td><td>cocotb、XSim</td><td>波形及测试结果</td></tr><tr><td>综合与实现</td><td>Vivado Tcl</td><td>综合、布局布线报告</td></tr><tr><td>时序分析</td><td>Vivado Timing Analyzer</td><td>WNS、TNS、时钟约束</td></tr><tr><td>资源分析</td><td>Vivado Utilization</td><td>LUT、FF、DSP、BRAM</td></tr><tr><td>硬件验证</td><td>ILA、测试信号源</td><td>实测波形及错误统计</td></tr><tr><td>结果归档</td><td>Python、JSON、Git</td><td>可重复的工程验证记录</td></tr></tbody></table>
+<p>建议让AI负责代码生成、测试用例补充、脚本编写及报告分析，而最终功能是否正确、时序是否收敛，应由实际EDA工具和硬件测试结果判定。</p>
+<h3>3.3 探测器电子学参考验证项目</h3>
+<p>建议选择一个具有通用价值的FPGA模块作为首个验证工程：多通道Hit数据汇聚及时间戳排序模块。</p>
+<table><thead><tr><th>参数</th><th>示例设计要求</th></tr></thead><tbody><tr><td>输入通道数</td><td>8</td></tr><tr><td>单Hit数据宽度</td><td>64 bit</td></tr><tr><td>FPGA工作时钟</td><td>125 MHz</td></tr><tr><td>输出总线宽度</td><td>64 bit</td></tr><tr><td>输入接口</td><td>Valid/Ready</td></tr><tr><td>输出接口</td><td>AXI-Stream</td></tr><tr><td>主要功能</td><td>仲裁、FIFO、时间戳排序</td></tr><tr><td>异常处理</td><td>溢出计数、反压、复位恢复</td></tr></tbody></table>
+<p>以上为建议的原型参数，不对应某个现有实验的正式接口规范。</p>
+<p>输出总线的理论最大数据率为：</p>
+<div class="formula">R<sub>max</sub> = W f<sub>clk</sub></div>
+<p>对于64 bit、125 MHz总线：</p>
+<div class="formula">R<sub>max</sub> = 64 × 125 × 10<sup>6</sup> = 8 Gbps</div>
+<p>假设总线有效利用率为80%，则持续有效数据吞吐能力为6.4 Gbps。</p>
+<table><thead><tr><th>总线利用率</th><th>有效吞吐能力</th></tr></thead><tbody><tr><td>25%</td><td>2.0 Gbps</td></tr><tr><td>50%</td><td>4.0 Gbps</td></tr><tr><td>75%</td><td>6.0 Gbps</td></tr><tr><td>80%</td><td>6.4 Gbps</td></tr><tr><td>100%</td><td>8.0 Gbps</td></tr></tbody></table>
+<p>需要注意，时间戳全局排序还需要明确最大乱序范围、等待窗口及无数据通道的处理规则。不能仅凭普通FIFO和轮询仲裁保证全局时间顺序。</p>
+<h3>3.4 自动化工程验收条件</h3>
+<table><thead><tr><th>验收项目</th><th>建议判据</th></tr></thead><tbody><tr><td>基本功能</td><td>全部预定义测试通过</td></tr><tr><td>数据完整性</td><td>设计负载范围内无非预期丢失</td></tr><tr><td>时间戳排序</td><td>在规定乱序窗口内正确</td></tr><tr><td>反压处理</td><td>数据保持及握手符合接口规范</td></tr><tr><td>FIFO溢出</td><td>可检测、可计数</td></tr><tr><td>时序收敛</td><td>WNS ≥ 0，TNS = 0</td></tr><tr><td>时钟约束</td><td>无非预期未约束路径</td></tr><tr><td>资源消耗</td><td>不超过预先设定预算</td></tr><tr><td>可重复性</td><td>固定工程版本和工具配置后可重复验证</td></tr></tbody></table>
+<p>其中，WNS和TNS达标只是时序验收的必要条件，还应检查保持时间、跨时钟域设计及约束完整性。</p>
+<p>这一验证工程可以作为后续FELIX、SRS/VMM及自研ASIC读出系统开发中的通用数字电子学研究基础。</p>
+<h2>四、CERN DRD3研发周跟踪</h2>
+<p><strong>会议日期：</strong>2026年12月14—18日。</p>
+<p>本期重新取得CERN官方会议概览，确认会议计划持续至12月18日当地时间15:00。</p>
+<p>今日为会议第四日，但本期尚未取得第三日的完整技术报告。因此，以下研究方向继续列入待核验清单，不作为新成果重复报道。</p>
+<table><thead><tr><th>待核验项目</th><th>优先提取内容</th></tr></thead><tbody><tr><td>PAIRS</td><td>四维径迹探测系统架构</td></tr><tr><td>LATRIC</td><td>实测时间精度、功耗及多通道性能</td></tr><tr><td>HERIS</td><td>RISC-V架构、抗辐照及接口</td></tr><tr><td>MAPS</td><td>像素结构、功耗、数据率</td></tr><tr><td>HV-CMOS</td><td>电荷收集、输入电容及辐照性能</td></tr><tr><td>LGAD／AC-LGAD</td><td>定时与位置分辨率、联合测试</td></tr></tbody></table>
+<p>原始来源：<a href="https://indico.cern.ch/event/1646883/overview">CERN DRD3会议概览</a>。</p>
+<h2>五、固定来源增量核验状态</h2>
+<table><thead><tr><th>来源</th><th>本期核验状态</th></tr></thead><tbody><tr><td>CERN DRD3</td><td>已复核官方会议概览</td></tr><tr><td>CERN DRD1</td><td>独立核验未完成</td></tr><tr><td>CERN DRD7</td><td>独立核验未完成</td></tr><tr><td>PS/SPS Users Meeting</td><td>独立核验未完成</td></tr><tr><td>TWEPP</td><td>独立核验未完成</td></tr><tr><td>EP-ESE</td><td>独立核验未完成</td></tr><tr><td>ATLAS／FELIX／SRS／VMM</td><td>未完成独立增量核验</td></tr><tr><td>INFN／NA60+／DiCE</td><td>独立核验未完成</td></tr><tr><td>IHEP／HERD／CEPC／BESIII／CSNS</td><td>独立核验未完成</td></tr><tr><td>AMD／Xilinx</td><td>独立核验未完成</td></tr><tr><td>arXiv</td><td>组合检索未取得有效新增工程论文</td></tr><tr><td>Codex</td><td>已取得正式版本详细发布说明及新预览版本记录</td></tr></tbody></table>
+<p>本期检索覆盖不足，不能将未发现新增资料等同于相关项目没有更新。</p>
+<h2>六、今日最值得深入阅读的3份资料</h2>
+<p><strong>1. Codex CLI 0.178.0正式发布说明</strong></p>
+<p>重点关注JSON执行日志、自动化工程验证及长任务执行控制。</p>
+<p><a href="https://github.com/openai/codex/releases">Codex官方发布列表</a>。</p>
+<p><strong>2. CERN DRD3第六次固体探测器研发周</strong></p>
+<p>继续跟踪新上传的原始技术报告，尤其是读出ASIC和传感器联合测试结果。</p>
+<p><a href="https://indico.cern.ch/event/1646883/overview">CERN Indico会议主页</a>。</p>
+<p><strong>3. Codex 0.180.0-alpha.2预览版本</strong></p>
+<p>作为后续正式版本的跟踪入口，目前尚无足够资料评价具体工程性能变化。</p>
+<p><a href="https://github.com/openai/codex/releases">Codex官方发布列表</a>。</p>
+<h2>七、简短技术趋势</h2>
+<p>AI辅助科研工程开发值得进一步从代码生成转向可验证的工程自动化。</p>
+<p>对于探测器电子学研究，尤其值得建立统一的RTL仿真、时序检查、资源统计、持续吞吐量测试及硬件验收流程。这样才能客观评价不同AI模型和开发工具对实际科研工程效率的影响。</p>
+<p>本期尚未确认严格增量窗口内新的定量探测器工程成果。第三章属于独立工程分析，不计入新增科研成果。</p>
+<section class="historical"><h3>今日HTML附件交付状态（原晨报记录）</h3><p>本期正文已完成，但HTML附件尚未成功生成。实际文件检查确认目标文件不存在，因此不提供未经验证的下载链接。</p><table><thead><tr><th>交付项目</th><th>状态</th></tr></thead><tbody><tr><td>晨报正文</td><td>已完成</td></tr><tr><td>HTML文件写入</td><td>未完成</td></tr><tr><td>UTF-8及完整性校验</td><td>未完成</td></tr><tr><td>可下载附件</td><td>未完成</td></tr><tr><td>固定科研来源核验</td><td>部分完成</td></tr></tbody></table><p>本期未达到完整交付要求，检索覆盖及HTML附件生成均有欠缺。</p><p>保留本期正文作为下一期增量检索依据。未生成ZIP，未上传Google Drive，未修改原Work任务。</p><p><strong>补生成记录：</strong>2026年12月17日从历史检索片段恢复七章正文、表格和公式。工作流图等价重绘，原始引用卡片与链接标签不能直接恢复，相关官方入口按资料名称补入；未重新检索当日科研信息。</p></section></main></body></html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>科研技术晨间简报｜2026-12-16</title><style>*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#25354a;font-family:system-ui,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:16px;line-height:1.78}main{max-width:1050px;margin:28px auto;background:white;padding:42px 48px;border:1px solid #dce5ed;border-radius:12px}h1{color:#123b5c;font-size:30px;line-height:1.35;margin:0 0 22px;padding-bottom:18px;border-bottom:3px solid #1686a0}h2{color:#123b5c;font-size:23px;margin:36px 0 15px;border-left:5px solid #1686a0;padding-left:12px}h3{color:#245570;font-size:19px;margin:24px 0 9px}p{margin:12px 0}table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}th,td{border:1px solid #d5e0e8;padding:10px 12px;text-align:left;vertical-align:top}th{background:#e9f2f7;color:#173b52}tr:nth-child(even){background:#f8fafc}a{color:#096a93}code{background:#eaf1f5;padding:2px 4px;border-radius:4px}.formula{text-align:center;background:#f3f7fa;border-radius:6px;padding:14px;font-family:Cambria,serif;font-size:20px}.panel,figure{background:#f6fafc;border:1px solid #dbe5ee;border-radius:8px;padding:18px;margin:18px 0}figure svg{display:block;max-width:100%;height:auto;margin:auto}figcaption{font-size:14px;color:#52667b;margin-top:10px}.barrow{display:grid;grid-template-columns:125px 1fr 110px;gap:10px;align-items:center;margin:10px 0}.bar{height:20px;background:#e0e9ef;border-radius:4px;overflow:hidden}.bar i{height:100%;display:block;background:#548eaf}.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}.controls label{display:block}input,select{font:inherit;width:100%;padding:6px;border:1px solid #aebfcb;border-radius:4px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.metrics div{padding:12px;background:white;border:1px solid #d0dde5;border-radius:5px}.metrics b{display:block;font-size:20px;color:#16546b}.note{color:#52667b;font-size:14px}.historical{background:#fff8e7;border:1px solid #e5d3aa;padding:12px 16px;border-radius:6px}.flow{display:grid;gap:5px;max-width:480px;margin:auto;text-align:center}.flow div{border:1px solid #6b9bab;background:#eaf5f8;padding:10px;border-radius:5px}.flow b{color:#245570}@media(max-width:700px){main{margin:0;padding:20px;border:0;border-radius:0}table{font-size:13px}th,td{padding:7px}.controls,.metrics{grid-template-columns:1fr}.barrow{grid-template-columns:92px 1fr 90px}}@media print{body{background:white}main{padding:0;margin:0;border:0;max-width:none}h2,h3{break-after:avoid}table,figure,.panel{break-inside:avoid}}</style></head><body><main><h1>科研技术晨间简报｜2026-12-16（周三）</h1>
+<p><strong>检索截止：</strong>2026年12月16日08:30（北京时间，CERN当地01:30 CET）。</p>
+<p><strong>增量基线：</strong>12月15日完整晨报及补生成的 <code>Research_Briefing_2026-12-15.html</code>。</p>
+<p><strong>严格增量窗口：</strong>12月15日08:30—12月16日08:30。</p>
+<p><strong>本期重点：</strong>Codex CLI 0.178.0正式版本、DRD3固体探测器研发周，以及高密度定时ASIC的功耗与数据传输架构分析。</p>
+<h2>一、今日科研技术概览</h2>
+<p>本期确认OpenAI官方更新日志已列出Codex CLI 0.178.0正式版本，发布日期为12月15日。同时，GitHub发布列表出现0.179.0-alpha.3及alpha.4预览版本。</p>
+<p>探测器电子学方面，DRD3研发周仍是本周重点跟踪对象，但本期检索尚未取得第二日会议的完整技术报告，不能确认LATRIC、HERIS及其他固体探测器读出ASIC的新增测试结果。</p>
+<table><thead><tr><th>技术方向</th><th>本期核验结果</th><th>关注价值</th></tr></thead><tbody><tr><td>Codex CLI 0.178.0</td><td>官方更新日志确认</td><td>高</td></tr><tr><td>Codex 0.179系列</td><td>新预览版本记录</td><td>低</td></tr><tr><td>CERN DRD3</td><td>官方会议概览已复核</td><td>高，待讲稿</td></tr><tr><td>LATRIC／HERIS</td><td>未取得新增实测数据</td><td>高，待核验</td></tr><tr><td>高密度定时ASIC</td><td>补充系统工程分析</td><td>高</td></tr><tr><td>FPGA／Trigger／DAQ</td><td>未确认新增工程成果</td><td>待核验</td></tr></tbody></table>
+<p>本期不重复报道昨日LATRIC历史设计参数及事件驱动TDC基本原理。</p>
+<h2>二、Codex CLI 0.178.0正式版本</h2>
+<p><strong>发布日期：</strong>2026年12月15日。</p>
+<p><strong>来源：</strong>OpenAI官方ChatGPT与Codex更新日志。</p>
+<p><strong>增量属性：</strong>官方日志已确认发布日期，但尚未取得正式版本精确UTC发布时间，因此不能完全确认其属于本期严格24小时窗口。</p>
+<h3>2.1 版本变化</h3>
+<table><thead><tr><th>项目</th><th>此前已核验版本</th><th>本期核验结果</th></tr></thead><tbody><tr><td>正式版本</td><td>0.177.4</td><td>0.178.0</td></tr><tr><td>预览版本</td><td>0.178.0-alpha.6</td><td>0.179.0-alpha.4</td></tr><tr><td>alpha.3 Commit</td><td>—</td><td>507f9a2</td></tr><tr><td>alpha.4 Commit</td><td>—</td><td>8d5f793</td></tr><tr><td>默认模型配置</td><td>此前已报道Astra配置变化</td><td>进一步明确适用账户条件</td></tr></tbody></table>
+<p>官方更新日志指出，对于符合条件且尚未配置模型的个人及企业账户，新对话默认采用GPT-6.3 Astra；用户也可以仅在当前对话中试用，而不改变保存的默认配置。</p>
+<p>不同GitHub发布列表的索引状态并不完全一致，部分页面仍将0.177.4标记为最新正式版本。本期以官方更新日志作为0.178.0版本发布的主要依据，不将索引差异解释为版本撤回。</p>
+<h3>2.2 对科研工程开发的影响</h3>
+<p>本次更新值得关注的一个实际问题是：工具升级可能同时改变CLI版本和默认模型。如果不控制模型配置，前后两次工程测试的差异将难以归因。</p>
+<p>例如，在使用Codex开发FPGA固件时，应该分别记录CLI版本、模型、推理配置、工程Commit及综合工具版本，而不是仅记录Codex版本号。</p>
+<table><thead><tr><th>测试组</th><th>CLI版本</th><th>模型配置</th><th>验证目的</th></tr></thead><tbody><tr><td>A</td><td>0.177.4</td><td>固定</td><td>建立基线</td></tr><tr><td>B</td><td>0.178.0</td><td>与A相同</td><td>比较CLI版本影响</td></tr><tr><td>C</td><td>0.178.0</td><td>新模型</td><td>比较模型影响</td></tr><tr><td>D</td><td>0.178.0</td><td>新模型及不同推理配置</td><td>比较性能与资源消耗</td></tr></tbody></table>
+<p>建议在独立测试环境中验证，不直接替换正在使用的稳定工程环境。</p>
+<p><strong>关注价值：高。</strong> 版本升级具有明确的配置管理意义，但尚无独立测试证明其能够提高FPGA设计质量，也没有证据表明其解决了普通Chat定时任务附件下载异常。</p>
+<p>原始资料：<a href="https://learn.chatgpt.com/docs/changelog?type=chatgpt-desktop-app&amp;utm_source=chatgpt.com">官方更新日志</a> · <a href="https://github.com/openai/codex/releases?utm_source=chatgpt.com">Codex GitHub Releases</a>。</p>
+<h2>三、CERN DRD3：固体探测器研发周跟踪</h2>
+<p><strong>会议日期：</strong>2026年12月14—18日。</p>
+<p><strong>来源：</strong>CERN Indico、DRD3官方网站。</p>
+<p>本期重新核验了DRD3官方会议主页。会议仍处于计划举行期间，今日为第三日，涉及WG2/WP2、WG4、WG3/WP3及合作组委员会会议等安排。</p>
+<p>但目前取得的仍主要是会议概览，而不是12月15日各项技术报告的完整附件。昨日报道的PAIRS、LATRIC和HERIS继续保留在待核验清单中，不作为今日新增成果重复报道。</p>
+<p>此外，DRD3官方网站列出了2027年相关会议安排，可作为后续科研资料跟踪索引。其实际网页更新时间尚未核实。</p>
+<table><thead><tr><th>后续会议</th><th>计划日期</th><th>重点关注方向</th></tr></thead><tbody><tr><td>Trento 2027</td><td>2027年2月9—11日</td><td>硅探测器辐照耐受</td></tr><tr><td>BTTB 15</td><td>2027年4月12—16日</td><td>束流测试、测试系统</td></tr><tr><td>Elba 2027</td><td>2027年5月23—29日</td><td>粒子探测器综合技术</td></tr><tr><td>第七次DRD3研发周</td><td>2027年6月21—25日</td><td>固体探测器及电子学</td></tr><tr><td>TWEPP 2027</td><td>2027年10月11—15日</td><td>ASIC、FPGA、Trigger/DAQ</td></tr></tbody></table>
+<p><strong>关注价值：高。</strong> 本周仍应优先获取DRD3原始讲稿。上述2027年会议安排仅作为计划索引，不计入本期新增技术成果。</p>
+<p>原始资料：<a href="https://indico.cern.ch/event/1646883/overview?utm_source=chatgpt.com">DRD3本周会议主页</a> · <a href="https://drd3.web.cern.ch/conferences-workshops/?utm_source=chatgpt.com">DRD3会议及研讨会索引</a>。</p>
+<h2>四、专题工程分析：128通道高精度定时ASIC的系统设计约束</h2>
+<p>以下为基于昨日LATRIC专题开展的独立工程计算，<strong>不是LATRIC最新测试结果，也不是DRD3本周新公布的设计指标。</strong></p>
+<p>昨日重点分析了事件驱动TDC的平均功耗。今日进一步研究一个更接近实际芯片及读出板设计的问题：当通道数扩展至128时，模拟前端、TDC、数字逻辑、数据链路及散热之间如何匹配？</p>
+<h3>4.1 通道功耗与芯片总功耗</h3>
+<p>假设单通道模拟前端功耗为6 mW，事件驱动TDC平均功耗为29.8 μW，暂不计入其他电路。</p>
+<div class="formula">P<sub>ASIC</sub> = N<sub>ch</sub>(P<sub>AFE</sub> + P<sub>TDC</sub>) + P<sub>shared</sub></div>
+<p>其中，P_shared 包括PLL、时钟分配、事件组织、串行器、配置接口及其他公共模块。</p>
+<table><thead><tr><th>通道数</th><th>模拟前端功耗</th><th>TDC平均功耗</th><th>两项合计</th></tr></thead><tbody><tr><td>8</td><td>48 mW</td><td>0.24 mW</td><td>48.24 mW</td></tr><tr><td>16</td><td>96 mW</td><td>0.48 mW</td><td>96.48 mW</td></tr><tr><td>32</td><td>192 mW</td><td>0.95 mW</td><td>192.95 mW</td></tr><tr><td>64</td><td>384 mW</td><td>1.91 mW</td><td>385.91 mW</td></tr><tr><td>128</td><td>768 mW</td><td>3.81 mW</td><td>771.81 mW</td></tr></tbody></table>
+<figure><h3>128通道ASIC功耗构成估算</h3><div class="barrow"><span>模拟前端</span><div class="bar"><i style="width:100.0000%"></i></div><b>768.00 mW</b></div><div class="barrow"><span>事件驱动TDC</span><div class="bar"><i style="width:0.4961%"></i></div><b>3.81 mW</b></div><figcaption>模拟前端约占两项合计功耗的99.5%。尚未计入公共电路及高速链路功耗。</figcaption></figure>
+<p>这一计算说明，在事件驱动TDC平均功耗已经较低的情况下，进一步降低整个ASIC功耗的重点可能转向模拟前端，而不再是单纯优化TDC。</p>
+<h3>4.2 数据帧与输出带宽</h3>
+<p>假设每个有效Hit采用64 bit记录格式，包含通道编号、ToA、ToT、状态标志及辅助时间信息。</p>
+<p>原始有效数据率为：</p>
+<div class="formula">R<sub>data</sub> = N<sub>ch</sub> R<sub>hit</sub> B<sub>hit</sub></div>
+<p>若链路有效载荷效率为 η，则最低理论线路速率为：</p>
+<div class="formula">R<sub>line</sub> = R<sub>data</sub> / η</div>
+<p>对于128通道ASIC，假设有效载荷效率为80%。</p>
+<table><thead><tr><th>单通道平均Hit Rate</th><th>有效数据率</th><th>最低理论线路速率</th></tr></thead><tbody><tr><td>10 kHz</td><td>81.92 Mbps</td><td>102.4 Mbps</td></tr><tr><td>50 kHz</td><td>409.6 Mbps</td><td>512 Mbps</td></tr><tr><td>100 kHz</td><td>819.2 Mbps</td><td>1.024 Gbps</td></tr><tr><td>500 kHz</td><td>4.096 Gbps</td><td>5.12 Gbps</td></tr><tr><td>1 MHz</td><td>8.192 Gbps</td><td>10.24 Gbps</td></tr></tbody></table>
+<figure><h3>128通道ASIC输出带宽需求</h3><div class="barrow"><span>10 kHz</span><div class="bar"><i style="width:1.0000%"></i></div><b>0.102 Gbps</b></div><div class="barrow"><span>50 kHz</span><div class="bar"><i style="width:5.0000%"></i></div><b>0.512 Gbps</b></div><div class="barrow"><span>100 kHz</span><div class="bar"><i style="width:10.0000%"></i></div><b>1.024 Gbps</b></div><div class="barrow"><span>500 kHz</span><div class="bar"><i style="width:50.0000%"></i></div><b>5.120 Gbps</b></div><div class="barrow"><span>1 MHz</span><div class="bar"><i style="width:100.0000%"></i></div><b>10.240 Gbps</b></div><figcaption>64 bit/Hit，80%有效载荷效率；尚未预留额外的突发流量裕量。</figcaption></figure>
+<p>当平均Hit Rate达到500 kHz时，即使已经不传输完整波形，仅传输提取后的时间和电荷信息，单颗128通道ASIC仍可能需要数Gbps输出链路。</p>
+<h3>4.3 ASIC与FPGA之间的功能划分</h3>
+<figure><div class="flow"><div><b>128通道探测器</b><br>电荷信号</div><span>↓</span><div><b>模拟前端 + 甄别器</b><br>放大及时间提取</div><span>↓</span><div><b>事件驱动TDC阵列</b><br>ToA / ToT</div><span>↓</span><div><b>事件组织 + FIFO + Serializer</b><br>仲裁、缓存及串行传输</div><span>↓</span><div><b>FPGA读出板</b><br>解帧、时间对齐、数据汇聚</div><span>↓</span><div><b>高速网络及DAQ</b><br>持续读出、事件构建</div></div><figcaption>通用高密度定时ASIC读出架构，非LATRIC或HERIS官方系统框图。</figcaption></figure>
+<p>ASIC内部需要解决多通道同时产生Hit时的事件仲裁和缓存问题；FPGA则承担多ASIC数据汇聚、时钟域转换、时间戳校正及高速网络传输。</p>
+<p>两者之间的接口设计不能只依据平均数据率，还应考虑瞬时事件密度、允许死时间、缓存深度和链路恢复机制。</p>
+<h3>4.4 ASIC功耗与输出带宽计算器</h3>
+<div class="panel"><h3>多通道定时ASIC工程估算</h3><div class="controls"><label>ASIC通道数<select id="n"><option>16</option><option>32</option><option>64</option><option selected>128</option></select></label><label>单通道模拟前端功耗 (mW)<input id="afe" type="number" min="0" max="50" step="0.1" value="6"></label><label>单通道平均Hit Rate (kHz)<input id="rate" type="number" min="0" max="10000" value="100"></label><label>每Hit数据长度<select id="bits"><option>32</option><option>48</option><option selected>64</option><option>96</option></select></label><label>链路有效载荷效率 (%)<input id="eta" type="number" min="1" max="100" value="80"></label></div><div class="metrics"><div>模拟前端总功耗<b id="aout">768.00 mW</b></div><div>TDC总平均功耗<b id="tout">3.81 mW</b></div><div>有效数据率<b id="rout">0.819 Gbps</b></div><div>最低理论线路速率<b id="lout">1.024 Gbps</b></div></div><p class="note">TDC假设工作功耗1 mW、待机功耗20 μW、单次测量100 ns；忽略事件重叠。计算结果不包含公共电路、链路自身功耗及额外流量裕量。</p></div><script>(()=>{const el=id=>document.getElementById(id);const num=id=>Number(el(id).value);function calc(){const n=num('n'),a=num('afe'),r=Math.max(0,num('rate')),b=num('bits'),e=Math.min(100,Math.max(1,num('eta')))/100;const t=.02+.98*Math.min(1,r*1e-4),d=n*r*1000*b/1e9;el('aout').textContent=(n*a).toFixed(2)+' mW';el('tout').textContent=(n*t).toFixed(2)+' mW';el('rout').textContent=d.toFixed(3)+' Gbps';el('lout').textContent=(d/e).toFixed(3)+' Gbps';}['n','afe','rate','bits','eta'].forEach(x=>el(x).addEventListener('input',calc));calc();})();</script>
+<h3>4.5 FPGA缓存深度估算</h3>
+<p>假设ASIC持续输出819.2 Mbps有效数据，而FPGA后端传输暂时停止，则最低理论缓存容量为：</p>
+<div class="formula">D<sub>FIFO</sub> = R<sub>data</sub> T<sub>stall</sub> / 8</div>
+<table><thead><tr><th>后端暂停时间</th><th>单颗ASIC缓存需求</th></tr></thead><tbody><tr><td>1 μs</td><td>102.4 B</td></tr><tr><td>10 μs</td><td>1,024 B</td></tr><tr><td>100 μs</td><td>10,240 B</td></tr><tr><td>1 ms</td><td>102,400 B</td></tr><tr><td>10 ms</td><td>1,024,000 B</td></tr></tbody></table>
+<p>若一块FPGA读出板连接8颗相同ASIC，允许后端暂停1 ms，则理论最低缓存容量达到819,200 B，即800 KiB。</p>
+<p>这还没有考虑多个ASIC同时出现突发Hit的情况。因此实际工程中需要进一步确定：</p>
+<ul><li>ASIC内部事件FIFO与FPGA接收FIFO的容量分配。</li><li>数据链路是否支持反压及流量控制。</li><li>FPGA片内BRAM与外部DDR的使用边界。</li><li>缓存溢出时的丢失计数、错误标记及恢复机制。</li><li>多ASIC之间的时间戳一致性及事件排序。</li></ul>
+<p>对于连续读出DAQ系统，这些指标与前端ASIC定时精度同样重要。</p>
+<h2>五、固定来源增量核验状态</h2>
+<table><thead><tr><th>来源</th><th>本期核验结果</th></tr></thead><tbody><tr><td>CERN DRD3</td><td>已复核官方会议概览及后续会议索引</td></tr><tr><td>CERN DRD1</td><td>组合检索未取得新讲稿</td></tr><tr><td>CERN DRD7</td><td>组合检索未取得有效新增报告</td></tr><tr><td>PS/SPS Users Meeting</td><td>组合检索未取得有效增量</td></tr><tr><td>TWEPP</td><td>取得2027年会议计划索引</td></tr><tr><td>EP-ESE</td><td>独立核验未完成</td></tr><tr><td>ATLAS／FELIX</td><td>未确认新增工程成果</td></tr><tr><td>SRS／VMM</td><td>新讲稿待获取</td></tr><tr><td>INFN／NA60+／DiCE</td><td>独立核验未完成</td></tr><tr><td>IHEP／HERD／CEPC／BESIII／CSNS</td><td>独立核验未完成</td></tr><tr><td>AMD／Xilinx</td><td>独立核验未完成</td></tr><tr><td>arXiv</td><td>组合检索未取得有效新增工程论文</td></tr><tr><td>Codex</td><td>官方更新日志确认0.178.0正式版本</td></tr></tbody></table>
+<p>本期检索覆盖不完整。尤其是DRD3第二日技术讲稿尚未取得，不能据此判断相关研究没有更新。</p>
+<h2>六、今日最值得深入阅读的3份资料</h2>
+<p><strong>1. Codex CLI 0.178.0官方更新日志</strong></p>
+<p>重点关注默认模型配置、工具版本变化，以及科研工程开发中的可重复性验证。</p>
+<p><a href="https://learn.chatgpt.com/docs/changelog?type=chatgpt-desktop-app&amp;utm_source=chatgpt.com">官方更新日志</a>。</p>
+<p><strong>2. CERN第六次DRD3固体探测器研发周</strong></p>
+<p>继续优先跟踪LATRIC、HERIS、MAPS、LGAD及HV-CMOS相关报告附件。</p>
+<p><a href="https://indico.cern.ch/event/1646883/overview?utm_source=chatgpt.com">官方会议主页</a>。</p>
+<p><strong>3. DRD3 Conferences &amp; Workshops</strong></p>
+<p>作为2027年固体探测器、束流测试、抗辐照设计及读出电子学技术资料的长期跟踪索引。</p>
+<p><a href="https://drd3.web.cern.ch/conferences-workshops/?utm_source=chatgpt.com">官方会议索引</a>。</p>
+<p>后两项为持续跟踪入口，不是今日新发表的完整技术报告。</p>
+<h2>七、简短技术趋势</h2>
+<p>近期高精度定时ASIC研究值得从单通道性能进一步扩展到系统级评价。</p>
+<table><thead><tr><th>研究层级</th><th>主要评价指标</th></tr></thead><tbody><tr><td>模拟前端</td><td>ENC、带宽、定时抖动、功耗</td></tr><tr><td>TDC</td><td>Bin宽、精度、DNL、INL、平均功耗</td></tr><tr><td>ASIC系统</td><td>通道密度、事件仲裁、FIFO、输出带宽</td></tr><tr><td>FPGA读出</td><td>数据汇聚、缓存、时间同步、持续吞吐</td></tr><tr><td>完整DAQ</td><td>丢失率、系统延迟、可扩展性、可靠性</td></tr></tbody></table>
+<p>事件驱动TDC可以显著降低低占空比条件下的平均功耗，但高密度读出系统仍需同时解决模拟前端功耗、数据链路容量及突发流量缓存问题。</p>
+<p>本期尚未确认严格增量窗口内新的定量探测器工程成果。第四章为独立工程分析，不计入新增科研成果。后续仍以取得DRD3原始报告及实际测试数据为优先目标。</p>
+<section class="historical"><h3>今日HTML附件交付状态（原晨报记录）</h3><p>本期正文已完成，但尚未完成HTML文件写入及回读校验，因此暂不提供未经验证的下载链接。</p><p>本次实际检查确认 /mnt/data 输出目录可访问，12月12日至15日的历史HTML文件仍然存在，但12月16日的HTML文件尚未生成。</p><p>本期交付未完全达到既定要求，具体包括：</p><ul><li>HTML附件未完成。</li><li>DRD3第二日完整技术报告尚未取得。</li><li>部分固定科研来源未完成独立增量核验。</li></ul><p>保留本期正文及已报道资料作为后续增量检索依据。未生成ZIP，未上传Google Drive，未修改原Work任务。</p><p><strong>补生成记录：</strong>2026年12月17日补生成此HTML。正文、表格及明确的链接按原晨报恢复，图形及计算器等价重建，平台专用引用卡片未导出。</p></section></main></body></html>
