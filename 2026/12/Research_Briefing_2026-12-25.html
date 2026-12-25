@@ -1,0 +1,135 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>科研技术晨报｜2026-12-25</title><style>:root{color-scheme:light;--ink:#172b44;--blue:#245ca2;--muted:#66788c;--line:#dce4ee}*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:var(--ink);font:16px/1.82 system-ui,-apple-system,"Microsoft YaHei",sans-serif}main{max-width:980px;background:white;margin:20px auto;padding:30px 42px;border-radius:12px}nav{font-size:14px}h1{font-size:clamp(25px,4vw,36px);line-height:1.3;border-bottom:2px solid var(--blue);padding-bottom:18px}h2{font-size:23px;border-left:4px solid var(--blue);padding-left:12px;margin:36px 0 18px}h3{font-size:18px}a{color:var(--blue)}.caption,figcaption{color:var(--muted);font-size:14px}hr{border:0;border-top:1px solid var(--line);margin:26px 0}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;margin:12px 0 18px}th,td{text-align:left;padding:10px 12px;border:1px solid var(--line);vertical-align:top}th{background:#e8eff8}tbody tr:nth-child(even){background:#f8fafc}figure,.calc,.priority{margin:18px 0;border:1px solid var(--line);border-radius:10px;padding:18px}figure svg{width:100%;max-width:640px;display:block;margin:auto}figcaption{text-align:center}.formula{font-size:20px;overflow:auto;text-align:center;padding:15px;background:#f3f6fa;border-radius:8px}.calc label{display:block;margin:10px 0}.calc input{width:100%;accent-color:var(--blue)}.calc output{float:right;font-weight:600}.number,.metrics strong{font-size:30px;color:#0d9488}.bar{height:16px;background:#0d9488;border-radius:20px;overflow:hidden}.bar span{height:100%;display:block;background:#64748b}.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.metrics section{border:1px solid var(--line);padding:16px;border-radius:8px}.metrics p{margin:0}.priority-title{display:flex;justify-content:space-between}.priority-bar{height:5px;border-radius:5px;background:#e5eaf0;margin:6px 0}.priority-bar i{display:block;height:5px;background:#64748b;border-radius:5px}.priority p{margin:4px 0 16px}.archive-note{border-top:1px solid var(--line);font-size:14px;color:var(--muted);margin:24px 0 0;padding-top:12px}code{background:#f3f6fa;padding:1px 3px} @media(max-width:600px){main{margin:0;padding:20px 16px;border-radius:0}th,td{padding:7px}.metrics{grid-template-columns:1fr}}@media print{body{background:white}main{margin:0;padding:0}a{color:black}figure,table{break-inside:avoid}}</style></head><body><main><nav><a href="https://phonelear.github.io/">晨报总首页</a> · <a href="https://phonelear.github.io/research-briefing/2026/12/index.html">12月归档</a></nav><h1>科研技术晨报｜2026-12-25（周五）</h1>
+<p class="caption">Detector Electronics · FPGA · ASIC · Trigger &amp; DAQ · Scientific Computing</p>
+<p><strong>计划检索截止：</strong>2026年12月25日08:30（北京时间，CERN当地01:30 CET）。</p>
+<p><strong>增量基线：</strong>12月24日晨报完整聊天正文及已报道资料记录。昨日HTML已生成，但GitHub发布尚未确认完成。</p>
+<p><strong>严格增量窗口：</strong>12月24日08:30—25日08:30。实际检索于08:27左右启动，末段窗口未独立核验。</p>
+<p><strong>本期重点：</strong>科研软件运行可靠性、Codex文件交付问题、LIGHT01精密定时ASIC、ATLAS升级工程及本周技术脉络。</p>
+<hr>
+<h2>一、今日科研技术概览</h2>
+<p>本期公开检索未确认严格增量窗口内足以改变探测器电子学硬件选型的新工程成果。</p>
+<p>科研软件方面，12月24日Codex主分支出现多项涉及MCP、模型缓存、远程执行环境及任务恢复的代码更新。同时，GitHub出现Windows环境下文件生成后无法预览和下载的问题报告，值得关注。</p>
+<p>探测器电子学方面，补查了近期CERN DRD3会议的LIGHT01 ASIC和SiEM探测器资料。这些报告具有较高工程参考价值，但报告日期早于本期增量窗口，不作为当日新增成果统计。</p>
+<div class="table-wrap"><table><thead><tr><th>技术方向</th><th>核验结果</th><th>关注价值</th></tr></thead><tbody><tr><td>LIGHT01 ASIC</td><td>28 nm CMOS，首片测试及Ti-LGAD集成</td><td>高</td></tr><tr><td>SiEM</td><td>辐照后内部电荷倍增研究</td><td>高</td></tr><tr><td>ATLAS TGC</td><td>1,392块前端板安装及测试完成，12月21日公布</td><td>高</td></tr><tr><td>Codex</td><td>12月24日主分支更新</td><td>中</td></tr><tr><td>Windows文件交付</td><td>新增公开故障报告</td><td>高</td></tr><tr><td>AMD FPGA</td><td>未确认新增器件或正式工具版本</td><td>待跟踪</td></tr><tr><td>FELIX、SRS/VMM</td><td>未确认新增工程成果</td><td>待跟踪</td></tr></tbody></table></div>
+<h2>二、LIGHT01：28 nm CMOS精密定时ASIC</h2>
+<p class="caption">报告日期：2026-12-15｜PSI｜CERN DRD3｜近期技术补查</p>
+<p>瑞士保罗谢勒研究所（PSI）公布了LIGHT01 ASIC首片测试及与Ti-LGAD传感器集成的研究进展。</p>
+<p>LIGHT01全称为LGAD-based Integrated Granular Hybrid Timing ASIC，面向未来高能物理实验的四维径迹探测，兼顾空间分辨率、时间分辨率、功耗及像素阵列扩展能力。</p>
+<p>官方报告摘要确认64个通道均具有功能，独立TDC初步测量抖动约20 ps。2026年8月已在DESY开展首次束流测试，数据仍在分析。 <a href="https://indico.cern.ch/event/1646883/contributions/7394911/">来源</a></p>
+<h3>2.1 主要技术参数</h3>
+<div class="table-wrap"><table><thead><tr><th>参数</th><th>LIGHT01</th></tr></thead><tbody><tr><td>研发单位</td><td>PSI</td></tr><tr><td>制造工艺</td><td>TSMC 28 nm CMOS</td></tr><tr><td>像素阵列</td><td>8 × 8</td></tr><tr><td>通道数</td><td>64</td></tr><tr><td>像素尺寸</td><td>100 × 100 μm²</td></tr><tr><td>单通道定时目标</td><td>30 ps RMS</td></tr><tr><td>功率密度目标</td><td>1 W/cm²</td></tr><tr><td>模拟前端</td><td>电荷灵敏放大器</td></tr><tr><td>甄别器</td><td>快速甄别器，局部阈值调节</td></tr><tr><td>TDC</td><td>环形振荡器型</td></tr><tr><td>TDC初步实测抖动</td><td>约20 ps</td></tr><tr><td>电荷相关测量</td><td>8 bit ToT</td></tr><tr><td>配套传感器</td><td>Ti-LGAD</td></tr></tbody></table></div>
+<p>注意：30 ps为设计目标，20 ps为独立TDC初步测量结果，不能直接视为完整探测器系统的时间分辨率。</p>
+<h3>2.2 ASIC内部功能结构</h3>
+<figure><svg viewBox="0 0 340 275" width="100%">
+    <rect x="110" y="8" width="120" height="32" rx="5" fill="#64748b" fill-opacity=".15" stroke="#64748b"/>
+    <text x="170" y="28" font-size="12" fill="currentColor" text-anchor="middle">Ti-LGAD Sensor</text>
+    <path d="M170 40 V58" stroke="currentColor" fill="none"/>
+    <rect x="110" y="58" width="120" height="34" rx="5" fill="#3b82f6" fill-opacity=".13" stroke="#3b82f6"/>
+    <text x="170" y="79" font-size="12" fill="currentColor" text-anchor="middle">CSA</text>
+    <path d="M170 92 V112" stroke="currentColor"/>
+    <rect x="90" y="112" width="160" height="36" rx="5" fill="#3b82f6" fill-opacity=".13" stroke="#3b82f6"/>
+    <text x="170" y="134" font-size="12" fill="currentColor" text-anchor="middle">Fast Discriminator</text>
+    <rect x="4" y="112" width="76" height="36" rx="4" fill="#64748b" fill-opacity=".1" stroke="#64748b"/>
+    <text x="42" y="127" font-size="10" fill="currentColor" text-anchor="middle">Threshold</text>
+    <text x="42" y="140" font-size="10" fill="currentColor" text-anchor="middle">Trim</text>
+    <path d="M80 130 H90 M170 148 V165 H82 V182 M170 165 H258 V182" stroke="currentColor" fill="none"/>
+    <rect x="12" y="182" width="140" height="42" rx="5" fill="#0d9488" fill-opacity=".13" stroke="#0d9488"/>
+    <text x="82" y="199" font-size="11" fill="currentColor" text-anchor="middle">Ring Oscillator TDC</text>
+    <text x="82" y="214" font-size="10" fill="currentColor" text-anchor="middle">Time measurement</text>
+    <rect x="188" y="182" width="140" height="42" rx="5" fill="#0d9488" fill-opacity=".13" stroke="#0d9488"/>
+    <text x="258" y="199" font-size="11" fill="currentColor" text-anchor="middle">8-bit ToT</text>
+    <text x="258" y="214" font-size="10" fill="currentColor" text-anchor="middle">Charge information</text>
+    <path d="M82 224 V237 H170 V245 M258 224 V237 H170" stroke="currentColor" fill="none"/>
+    <rect x="110" y="245" width="120" height="26" rx="4" fill="#64748b" fill-opacity=".12" stroke="#64748b"/>
+    <text x="170" y="262" font-size="11" fill="currentColor" text-anchor="middle">Digital Readout</text>
+  </svg><figcaption>根据公开摘要绘制的功能示意图，非原始ASIC电路图。</figcaption></figure>
+<h3>2.3 定时精度预算分析</h3>
+<p>对于LGAD与前端ASIC组成的完整测量系统，可以采用以下简化误差预算：</p>
+<div class="formula">σ<sub>total</sub><sup>2</sup> = σ<sub>sensor</sub><sup>2</sup> + σ<sub>FE</sub><sup>2</sup> + σ<sub>TDC</sub><sup>2</sup> + σ<sub>clock</sub><sup>2</sup> + σ<sub>residual</sub><sup>2</sup></div>
+<p>假定各项误差相互独立，系统目标为30 ps，而TDC贡献20 ps，则其他环节合计允许的RMS误差为：</p>
+<div class="formula">√(30² − 20²) = 22.36 ps</div>
+<section class="calc"><h3>定时误差预算计算器</h3><label>系统目标 <output id="targetval">30 ps</output><input id="target" type="range" min="10" max="100" step="1" value="30"></label><label>TDC误差贡献 <output id="tdcval">20 ps</output><input id="tdc" type="range" min="1" max="60" step="1" value="20"></label><p>其余环节允许的合计RMS误差</p><strong id="remaining" class="number">22.36 ps</strong><div class="bar"><span id="variance" style="width:44.444%"></span></div><p id="fraction">■ TDC方差占比 44.4%</p><p class="caption">独立工程估算，不是LIGHT01实测系统结果。</p></section>
+<h3>2.4 功耗分析</h3>
+<p>按照100 μm像素间距及1 W/cm²设计目标估算：</p>
+<ul><li>单像素功耗预算约100 μW。</li><li>64像素阵列对应约6.4 mW。</li><li>上述估算不包含阵列外围电路、数据传输及其他系统开销。</li></ul>
+<p><strong>关注价值：高。</strong> LIGHT01值得作为高密度精密定时ASIC的对照案例，特别是环形振荡器TDC、像素级功耗预算及ToT时间游走修正。</p>
+<p>原始资料：<a href="https://indico.cern.ch/event/1646883/contributions/7394911/">LIGHT01首片测试及Ti-LGAD集成报告（含PDF入口）</a>。</p>
+<p>本期读取了公开报告摘要，尚未深入分析PDF全文及测试曲线，历史全量去重亦未完成。</p>
+<hr>
+<h2>三、SiEM：不同于LGAD的内部电荷倍增机制</h2>
+<p class="caption">报告日期：2026-12-15｜CERN DRD3｜近期技术补查</p>
+<p>Silicon Electron Multiplier（SiEM）通过硅体内部的复合电极结构建立局部高电场，实现电荷倍增。</p>
+<p>与LGAD依赖特定掺杂增益层不同，SiEM主要利用电极结构及外加电势形成倍增区域，因此具有探索更高辐射耐受性的潜力。</p>
+<p>CERN报告介绍了Hamamatsu制造的功能性样品。初步辐照研究显示，在达到 10¹⁵ p/cm² 的质子注量后，仍观察到电荷倍增机制。该注量不能未经换算直接等同于1 MeV中子等效注量。 <a href="https://indico.cern.ch/event/1646883/contributions/7395033/">来源</a></p>
+<h3>3.1 与传统LGAD的对照</h3>
+<div class="table-wrap"><table><thead><tr><th>对照项目</th><th>LGAD</th><th>SiEM</th></tr></thead><tbody><tr><td>倍增机制</td><td>掺杂增益层</td><td>内部电极形成局部高场</td></tr><tr><td>主要研究方向</td><td>快速定时、辐照性能</td><td>高辐射环境下电荷倍增</td></tr><tr><td>制造重点</td><td>掺杂及结结构控制</td><td>深硅刻蚀及电极结构</td></tr><tr><td>前端电子学关注点</td><td>时间抖动、输入电容</td><td>输入电容、漏电流、偏置耦合</td></tr><tr><td>当前工程成熟度</td><td>已有大规模实验应用</td><td>研发验证阶段</td></tr></tbody></table></div>
+<h3>3.2 对电子学设计的意义</h3>
+<p>SiEM如果能够在高辐照条件下稳定维持增益，有可能降低前端电子学对极低噪声的部分压力。</p>
+<p>但其电极结构也可能引入新的输入电容、偏置耦合、漏电流及击穿约束。目前公开摘要不足以确定实际前端设计参数，不能直接判断现有LGAD ASIC是否可以无修改复用。</p>
+<p><strong>关注价值：高，仍需深入核验。</strong></p>
+<p>原始资料：<a href="https://indico.cern.ch/event/1646883/contributions/7395033/">Characterisation of irradiated Silicon Electron Multiplier Structures</a>。</p>
+<hr>
+<h2>四、Codex：12月24日代码更新及文件交付问题</h2>
+<h3>4.1 主分支工程更新</h3>
+<p class="caption">2026-12-24｜OpenAI Codex GitHub｜新增代码提交</p>
+<p>官方主分支提交记录出现以下更新：</p>
+<div class="table-wrap"><table><thead><tr><th>Commit</th><th>更新方向</th></tr></thead><tbody><tr><td><code>6982049</code></td><td>模型列表变化及过期缓存处理</td></tr><tr><td><code>1c48bf8</code></td><td>MCP预加载取消测试稳定性</td></tr><tr><td><code>68623d9</code></td><td>远程离线环境的启动及恢复</td></tr><tr><td><code>da3ed39</code></td><td>云端目录刷新与快照并发控制</td></tr><tr><td><code>cf78ff4</code></td><td>Skill分页读取处理</td></tr><tr><td><code>7a0bcab</code></td><td>会话启动持久化同步机制</td></tr></tbody></table></div>
+<p>这些属于12月24日公开提交记录，尚未确认全部进入正式发布版本。 <a href="https://github.com/openai/codex/commits">来源</a></p>
+<p>对科研工程而言，相关改动主要涉及长时间任务、外部工具调用、任务恢复和环境一致性，而不是HDL生成质量或FPGA综合性能本身。</p>
+<p><strong>关注价值：中。</strong></p>
+<p>原始资料：<a href="https://github.com/openai/codex/commits">Codex官方提交记录</a>。</p>
+<h3>4.2 Windows环境下生成文件无法下载</h3>
+<p class="caption">2026-12-24｜GitHub Issue #70464｜用户故障报告</p>
+<p>GitHub出现一项与科研文档交付流程较为相关的公开问题：</p>
+<p>Windows本地Work环境中，已经生成的Markdown文件能够显示文件卡片，但预览和下载均失败。报告所述软件包版本为 <code>26.1218.6710.0</code>。</p>
+<p>该问题目前属于用户报告，不能据此确认所有Windows客户端均受影响，也不能证明此前晨报HTML生成失败具有相同原因。 <a href="https://github.com/openai/codex/issues/70464">来源</a></p>
+<p>建议科研自动化文件交付继续区分四个独立验收环节：</p>
+<figure><svg viewBox="0 0 320 242" role="img" aria-label="文件交付四个独立验收环节"><rect x="25" y="8" width="270" height="42" rx="6" fill="#64748b" fill-opacity=".08" stroke="#94a3b8"/><circle cx="48" cy="29" r="12" fill="#2563eb" fill-opacity=".15"/><text x="48" y="33" font-size="12" text-anchor="middle" fill="currentColor">1</text><text x="174" y="33" font-size="12" text-anchor="middle" fill="currentColor">正文生成</text><path d="M160 50 v15 m-4 -5 l4 5 l4 -5" stroke="currentColor" fill="none"/><rect x="25" y="68" width="270" height="42" rx="6" fill="#64748b" fill-opacity=".08" stroke="#94a3b8"/><circle cx="48" cy="89" r="12" fill="#2563eb" fill-opacity=".15"/><text x="48" y="93" font-size="12" text-anchor="middle" fill="currentColor">2</text><text x="174" y="93" font-size="12" text-anchor="middle" fill="currentColor">文件写入及UTF-8回读</text><path d="M160 110 v15 m-4 -5 l4 5 l4 -5" stroke="currentColor" fill="none"/><rect x="25" y="128" width="270" height="42" rx="6" fill="#64748b" fill-opacity=".08" stroke="#94a3b8"/><circle cx="48" cy="149" r="12" fill="#2563eb" fill-opacity=".15"/><text x="48" y="153" font-size="12" text-anchor="middle" fill="currentColor">3</text><text x="174" y="153" font-size="12" text-anchor="middle" fill="currentColor">下载链接实际可用</text><path d="M160 170 v15 m-4 -5 l4 5 l4 -5" stroke="currentColor" fill="none"/><rect x="25" y="188" width="270" height="42" rx="6" fill="#64748b" fill-opacity=".08" stroke="#94a3b8"/><circle cx="48" cy="209" r="12" fill="#2563eb" fill-opacity=".15"/><text x="48" y="213" font-size="12" text-anchor="middle" fill="currentColor">4</text><text x="174" y="213" font-size="12" text-anchor="middle" fill="currentColor">GitHub上传及网页部署</text></svg></figure>
+<p>文件卡片的出现不代表文件实际可下载；仓库提交成功也不代表网页部署完成。</p>
+<p><strong>关注价值：高。</strong></p>
+<p>原始资料：<a href="https://github.com/openai/codex/issues/70464">GitHub Issue #70464</a>。</p>
+<hr>
+<h2>五、周五专题：本周技术脉络与索引</h2>
+<p><strong>周期：2026年12月21日—25日，第52周。</strong></p>
+<p>本周技术脉络按照可核验资料整理，包含本周公布的成果以及近期会议补查资料，并非本周全部晨报的完整索引。</p>
+<h3>5.1 ATLAS Phase-II：TGC前端电子学规模化安装</h3>
+<p>CERN于12月21日公布，经过约六个月的工作，ATLAS四个TGC Big Wheels共1,392块新前端电子学板的安装和测试已经完成，后续进入系统集成与调试阶段。 <a href="https://home.cern/science/long-shutdown-3">来源</a></p>
+<div class="metrics"><section><p>新前端电子学板</p><strong>1,392</strong><p>安装及测试完成</p></section><section><p>TGC Big Wheels</p><strong>4</strong><p>涉及的探测器大轮</p></section></div>
+<p>这一进展的主要价值在于规模化电子学部署，而非新ASIC性能纪录。后续值得重点关注批量板卡测试、时钟同步、链路误码率、故障定位及系统级commissioning。</p>
+<p>来源：<a href="https://home.cern/science/long-shutdown-3">CERN Long Shutdown 3工程进展</a>。</p>
+<h3>5.2 精密定时与四维径迹探测</h3>
+<p>近期DRD3报告体现出三条值得并行跟踪的技术路线：</p>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>核心技术</th><th>当前阶段</th></tr></thead><tbody><tr><td>LIGHT01</td><td>混合像素精密定时ASIC</td><td>首片测试及传感器集成</td></tr><tr><td>AC-DC RSD</td><td>时间与位置分离读出</td><td>仿真及结构设计</td></tr><tr><td>SiEM</td><td>内部电极电荷倍增</td><td>样品及辐照研究</td></tr></tbody></table></div>
+<p>AC-DC RSD已在昨日晨报介绍，本期仅列入周索引，不重复计为新增成果。</p>
+<h3>5.3 高速读出与低功耗像素</h3>
+<p>OCTOPUS项目近期公开报告涉及异步优先仲裁矩阵读出、列端时间戳及10 Gbit/s片外传输方案。其长期设计目标包括约3 μm空间分辨率、5 ns时间分辨率及100 MHz/cm²量级的计数率能力。</p>
+<p>这些属于项目设计目标及架构研究，不代表芯片已经同时实现全部指标。 <a href="https://indico.cern.ch/event/1646883/contributions/7399545/">来源</a></p>
+<div class="table-wrap"><table><thead><tr><th>参数</th><th>OCTOPUS设计方向</th></tr></thead><tbody><tr><td>空间分辨率</td><td>3 μm</td></tr><tr><td>时间分辨率</td><td>约5 ns</td></tr><tr><td>Hit Rate</td><td>约100 MHz/cm²</td></tr><tr><td>传感器厚度</td><td>约50 μm</td></tr><tr><td>长期功率密度目标</td><td>低于50 mW/cm²</td></tr><tr><td>高速输出</td><td>10 Gbit/s链路</td></tr><tr><td>矩阵读出</td><td>异步优先仲裁</td></tr></tbody></table></div>
+<p>来源：<a href="https://indico.cern.ch/event/1646883/contributions/7399545/">OCTOPUS项目报告</a>。</p>
+<h3>5.4 本周工程研究优先级</h3>
+<section class="priority"><div><div class="priority-title"><strong>精密定时ASIC误差预算</strong><span>P1</span></div><div class="priority-bar"><i style="width:100%"></i></div><p>比较前端噪声、TDC抖动、时间游走及参考时钟。</p></div><div><div class="priority-title"><strong>大规模前端电子学验证</strong><span>P1</span></div><div class="priority-bar"><i style="width:100%"></i></div><p>建立批量测试、同步、误码及故障诊断流程。</p></div><div><div class="priority-title"><strong>高计数率低功耗读出</strong><span>P2</span></div><div class="priority-bar"><i style="width:72%"></i></div><p>研究异步仲裁、缓存深度和持续流量压力测试。</p></div><div><div class="priority-title"><strong>科研软件自动化可靠性</strong><span>P2</span></div><div class="priority-bar"><i style="width:72%"></i></div><p>强化版本管理、任务恢复和文件交付验收。</p></div><p class="caption">研究优先级为工程分析建议，并非各项目官方评级。</p></section>
+<hr>
+<h2>六、固定来源核验及限制</h2>
+<div class="table-wrap"><table><thead><tr><th>来源</th><th>本期核验情况</th></tr></thead><tbody><tr><td>CERN DRD3</td><td>取得多项近期报告摘要及附件入口</td></tr><tr><td>CERN DRD1</td><td>组合检索未确认严格窗口内新增成果</td></tr><tr><td>CERN DRD7</td><td>未确认新增工程资料</td></tr><tr><td>PS/SPS Users Meeting</td><td>未确认新增资料，独立核验不足</td></tr><tr><td>TWEPP</td><td>未确认新增资料</td></tr><tr><td>EP-ESE</td><td>检索返回12月8日ATLAS LAr数字触发历史报告</td></tr><tr><td>ATLAS</td><td>核验LS3及TGC升级公开进展</td></tr><tr><td>FELIX、SRS/VMM</td><td>未确认新增版本或工程结果</td></tr><tr><td>INFN、NA60+、DiCE</td><td>未确认严格窗口内新增成果</td></tr><tr><td>IHEP、HERD、CEPC、BESIII、CSNS</td><td>检索返回历史资料，独立核验不足</td></tr><tr><td>AMD/Xilinx</td><td>未确认新增器件或正式版本</td></tr><tr><td>arXiv</td><td>未检得可确认的当日相关新增论文</td></tr><tr><td>Codex</td><td>核验12月24日代码提交及公开问题报告</td></tr></tbody></table></div>
+<p>本期没有取得全部固定来源的附件修订时间，也没有完成所有独立仓库的逐项检查。因此，未确认新增不等同于没有更新。</p>
+<hr>
+<h2>七、今日最值得深入阅读的3份资料</h2>
+<h3>01</h3>
+<p><strong><a href="https://indico.cern.ch/event/1646883/contributions/7394911/">LIGHT01 ASIC首片测试</a></strong></p>
+<p>重点提取TDC抖动测试条件、前端噪声、功耗分配、通道一致性及Ti-LGAD集成方式。</p>
+<p class="caption">优先级：高｜含PDF入口</p>
+<hr>
+<h3>02</h3>
+<p><strong><a href="https://indico.cern.ch/event/1646883/contributions/7395033/">SiEM辐照后电荷倍增研究</a></strong></p>
+<p>重点研究增益与偏置关系、辐照条件、漏电流及对前端电子学的要求。</p>
+<p class="caption">优先级：高｜含PDF入口</p>
+<hr>
+<h3>03</h3>
+<p><strong><a href="https://indico.cern.ch/event/1646883/contributions/7399545/">OCTOPUS高速低功耗像素读出</a></strong></p>
+<p>重点研究异步优先仲裁、列端时间戳、片外高速链路及FPGA验证平台。</p>
+<p class="caption">优先级：高｜含PDF入口</p>
+<h2>八、技术趋势与研究建议</h2>
+<p>本周值得持续关注的技术方向主要有四个：</p>
+<ul><li><strong>精密定时：</strong>从单独追求TDC精度转向传感器、模拟前端、TDC和时钟的联合优化。</li><li><strong>抗辐照：</strong>从电子学电路抗辐照进一步延伸至传感器内部增益机制的抗辐照设计。</li><li><strong>高速读出：</strong>将矩阵仲裁、数据压缩、缓存和高速链路作为完整系统进行优化。</li><li><strong>规模化工程：</strong>从单板功能验证转向千块级板卡生产、测试、安装及长期运行可靠性。</li></ul>
+<p>本期建议优先深入分析LIGHT01完整报告，并纳入精密定时ASIC技术参数对照表。</p>
+<h2>九、今日交付状态</h2>
+<ul><li><strong>Chat晨报正文：</strong>已完成。</li><li><strong>HTML附件：</strong>原晨报未完成实际文件写入及回读校验，预定文件名 Research_Briefing_2026-12-25.html。</li><li><strong>GitHub Pages：</strong>原晨报尚未执行当日文件上传及月度索引更新。</li><li>本期原始交付属于部分交付。</li></ul><footer class="archive-note">补生成说明：根据2026年12月25日当期聊天正文恢复。原记录末尾截断，第八章尾部和第九章依据已找回的文字记录补齐，不能保证末尾措辞逐字一致；聊天专用图表、引用及交互计算器转换为等价 SVG、原始来源链接与原生 HTML 控件。未重新检索或改动技术结论。</footer></main><script>const t=document.getElementById('target'),d=document.getElementById('tdc');function calc(){let a=Number(t.value),b=Number(d.value),p=100*b*b/(a*a);document.getElementById('targetval').textContent=a+' ps';document.getElementById('tdcval').textContent=b+' ps';document.getElementById('remaining').textContent=a>b?Math.sqrt(a*a-b*b).toFixed(2)+' ps':'TDC已达到或超过系统误差预算。';document.getElementById('variance').style.width=Math.min(100,p)+'%';document.getElementById('fraction').textContent='■ TDC方差占比 '+p.toFixed(1)+'%'}t.addEventListener('input',calc);d.addEventListener('input',calc);calc();</script></body></html>
