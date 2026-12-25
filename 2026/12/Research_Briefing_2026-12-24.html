@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>科研技术晨报｜2026-12-24（周四）</title><style>
+:root{color-scheme:light;--ink:#172b44;--blue:#245ca2;--muted:#66788c;--line:#dce4ee}*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:var(--ink);font:16px/1.82 system-ui,-apple-system,"Microsoft YaHei",sans-serif}main{max-width:980px;background:white;margin:20px auto;padding:30px 42px;border-radius:12px}nav{font-size:14px}h1{font-size:clamp(25px,4vw,36px);line-height:1.3;border-bottom:2px solid var(--blue);padding-bottom:18px}h2{font-size:23px;border-left:4px solid var(--blue);padding-left:12px;margin:36px 0 18px}a{color:var(--blue)}.caption{color:var(--muted);font-size:14px}.source{font-size:13px;border:1px solid var(--line);border-radius:8px;padding:2px 6px;text-decoration:none}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;margin:12px 0 18px}th,td{text-align:left;padding:10px 12px;border:1px solid var(--line);vertical-align:top}th{background:#e8eff8}tbody tr:nth-child(even){background:#f8fafc}.top3,.status{border:1px solid var(--line);border-radius:10px;padding:0 18px}.item{padding:14px 0;display:flex;gap:14px;align-items:flex-start}.item+.item{border-top:1px solid var(--line)}.item p{margin:4px 0}.num{font-size:22px;font-weight:bold;color:var(--blue);background:#edf3f9;border-radius:8px;padding:6px 12px}.status article{padding:14px 0}.status article+article{border-top:1px solid var(--line)}.status p{margin:4px 0}.good{color:#16836c}.pending{color:#9a6700}footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted);margin:24px 0 0;padding-top:12px}code{background:#f3f6fa;padding:1px 3px}@media(max-width:600px){main{margin:0;padding:20px 16px;border-radius:0}th,td{padding:7px}}@media print{body{background:white}main{margin:0;padding:0}a{color:black}table{break-inside:avoid}
+</style></head><body><main>
+<nav><a href="https://phonelear.github.io/">晨报总首页</a> · <a href="https://phonelear.github.io/research-briefing/2026/12/index.html">12月归档</a></nav>
+<h1>科研技术晨报｜2026-12-24（周四）</h1>
+<p><strong>计划截止：</strong>北京时间08:30；本次检索在08:27左右启动，最后数分钟未保证覆盖。已读取12月23日GitHub原文作为基线。</p>
+<h2>一、今日概览</h2>
+<p>确认两项窗口内日期相关更新：AMD Vivado IP封装文档及Codex预发布。未确认足以改变探测器硬件选型的新成果。另列一份近期会议资料作为技术补查，非24小时新增。</p>
+<h2>二、AMD Vivado 2026.2：IP加密密钥管理</h2>
+<p class="caption">2026-12-23 · AMD · 技术文档更新</p>
+<p>12月23日，AMD UG1118文档标注新版发布日期。IEEE 1735公钥位于Vivado安装目录的 <code>data/pubkey/</code>，文档区分现行和弃用密钥，并建议使用最新密钥。 <a class="source" href="https://docs.amd.com/r/en-US/ug1118-vivado-creating-packaging-custom-ip/AMD-IEEE-1735-2014-Public-Key?utm_source=chatgpt.com">UG1118</a></p>
+<p>工程意义：对于跨单位交付的加密Verilog/VHDL IP，应记录工具版本、密钥标识、目标器件及综合验证结果。升级工具前应以同一IP做解密、综合和实现回归。文档日期不等于Vivado新版本发布，也未证实密钥本身在当天发生变化。<strong>关注价值：中。</strong></p>
+<p><a href="https://docs.amd.com/r/en-US/ug1118-vivado-creating-packaging-custom-ip/AMD-IEEE-1735-2014-Public-Key?utm_source=chatgpt.com">AMD UG1118原文</a></p>
+<h2>三、Codex 0.181.0-alpha.9</h2>
+<p class="caption">2026-12-23 · OpenAI GitHub · 预发布版本</p>
+<p>12月23日官方发布列表出现0.181.0-alpha.7、.8和.9；.9对应99da2d9。相对昨日已报道的0.180.0-alpha.29，这是新的预发布序列。 <a class="source" href="https://github.com/openai/codex/releases?utm_source=chatgpt.com">GitHub</a></p>
+<p>主分支还出现Windows沙箱跳过锁定BitLocker卷及插件列表显示安装版本的提交。不能据此认定这些提交全部进入alpha.9。建议在独立测试环境验证Vivado MCP、文件访问及长时间构建，正式工程保持已验证版本。<strong>关注价值：中。</strong> <a class="source" href="https://github.com/openai/codex/commits?utm_source=chatgpt.com">GitHub</a></p>
+<p><a href="https://github.com/openai/codex/releases?utm_source=chatgpt.com">发布列表</a> · <a href="https://github.com/openai/codex/commits?utm_source=chatgpt.com">提交记录</a></p>
+<h2>四、近期技术补查：AC-DC RSD</h2>
+<p class="caption">2026-12-16 · CERN DRD3 · 近期会议资料</p>
+<p>12月16日CERN DRD3报告提出将电阻型LGAD的时间和位置测量分离：大面积AC耦合电极连接快速定时前端，小型DC耦合电极用于位置重建。已开展单个300 μm节距像素及3×3矩阵的LTspice研究，并给出初步TCAD结果。 <a class="source" href="https://indico.cern.ch/event/1646883/contributions/7394129/?utm_source=chatgpt.com">Indico</a></p>
+<p>这一架构值得用于评估双路径ASIC：定时通道关注噪声与信号斜率，位置通道关注电荷共享、输入阻抗和动态范围。尚不能将仿真结果当作实测性能。建议比较两路总功耗、通道密度及串扰。<strong>关注价值：高；非当日新增，历史全量去重未完成。</strong></p>
+<p><a href="https://indico.cern.ch/event/1646883/contributions/7394129/?utm_source=chatgpt.com">报告及PDF/PPTX入口</a></p>
+<h2>五、固定来源检查</h2>
+<div class="table-wrap"><table><thead><tr><th>方向</th><th>结果</th></tr></thead><tbody>
+<tr><td>DRD1、DRD7、TWEPP、EP-ESE、PS/SPS</td><td>组合检索未确认窗口内实质更新</td></tr>
+<tr><td>INFN、NA60+、DiCE、IHEP、HERD、CEPC、BESIII、CSNS</td><td>未检得可核验的新增工程成果</td></tr>
+<tr><td>ATLAS、FELIX、SRS/VMM、ASIC、高速链路</td><td>未确认新成果；未逐一核验全部仓库</td></tr>
+<tr><td>AMD FPGA、Ross</td><td>确认UG1118文档日期；未确认新器件或Ross版本</td></tr>
+</tbody></table></div>
+<p>上述为有限公开检索结果，不代表排除所有更新。未取得会议附件完整修订记录。</p>
+<h2>六、今日最值得深入阅读的3份资料</h2>
+<div class="top3">
+<div class="item"><span class="num">01</span><div><strong><a href="https://indico.cern.ch/event/1646883/contributions/7394129/?utm_source=chatgpt.com">AC-DC RSD</a></strong><p>双路径前端架构。</p></div></div>
+<div class="item"><span class="num">02</span><div><strong><a href="https://docs.amd.com/r/en-US/ug1118-vivado-creating-packaging-custom-ip/AMD-IEEE-1735-2014-Public-Key?utm_source=chatgpt.com">UG1118</a></strong><p>加密IP交付兼容性。</p></div></div>
+<div class="item"><span class="num">03</span><div><strong><a href="https://github.com/openai/codex/releases?utm_source=chatgpt.com">Codex Releases</a></strong><p>预发布版本跟踪。</p></div></div>
+</div>
+<h2>七、技术趋势</h2>
+<p>建议将传感器与前端联合优化、IP可复现交付和工具链版本隔离作为近期工程验证重点。本期新增有限，不据此判断行业趋势发生改变。</p>
+<h2>八、今日交付状态</h2>
+<p class="caption">以下为原晨报交付时的记录（非本次补发的实时状态）。</p>
+<div class="status">
+<article><strong class="good">Chat 正文</strong><p>已完成</p></article>
+<article><strong class="good">HTML 文件</strong><p>已实际生成并回读校验，UTF-8，4425字节，7个正文章节。</p><p><a href="Research_Briefing_2026-12-24.html" download>下载今日完整 HTML 晨报</a></p></article>
+<article><strong class="pending">GitHub Pages</strong><p>已成功读取昨日归档，但今日文件上传及月度索引更新尚未执行完成。</p><p><a href="https://phonelear.github.io/?utm_source=chatgpt.com">网站总首页</a> · <a href="https://phonelear.github.io/research-briefing/2026/12/index.html?utm_source=chatgpt.com">12月归档</a></p></article>
+</div>
+<p>本期为部分交付：正文与HTML附件已完成，GitHub发布尚未完成，未确认存在GitHub服务故障。</p>
+<footer>补生成说明：根据2026年12月24日的完整原始聊天正文恢复。原始附件无法读取；本文件为按原文重建的HTML，保留七个正文章节、第八节原交付记录、表格及公开原始资料链接。原有引用卡片及状态卡转换为等价HTML，历史文件大小并非本文件大小。未重新检索。</footer>
+</main></body></html>
