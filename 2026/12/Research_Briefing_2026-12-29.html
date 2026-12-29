@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>科研技术晨报｜2026-12-29（周二）</title><style>:root{--ink:#172b44;--blue:#245ca2;--muted:#60748a;--line:#dce4ee}*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:var(--ink);font:16px/1.76 system-ui,-apple-system,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:42px 28px 70px;background:white}nav{font-size:14px;color:var(--muted)}h1{font-size:clamp(26px,4vw,36px);line-height:1.28;margin:22px 0 15px}h2{border-top:2px solid var(--blue);padding-top:18px;margin:36px 0 15px;font-size:23px}h3{font-size:19px;margin-top:24px;color:var(--blue)}p{margin:12px 0}a{color:var(--blue);overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;font-size:14px}th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}th{background:#e8f0fa}tr:nth-child(even){background:#f7f9fc}.table-wrap{overflow:auto;margin:18px 0}.panel,figure{border:1px solid var(--line);border-radius:12px;padding:18px;margin:16px 0;background:#fbfcfe}.panel p{margin:7px 0}.metrics,.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.metrics>div{background:#edf4fc;border-radius:8px;padding:12px}.metrics b{display:block;color:var(--blue);font-size:25px}small,.caption,figcaption{color:var(--muted);font-size:13px}figure svg{width:100%;height:auto;max-width:550px;display:block;margin:auto}figcaption{text-align:center}.formula{font-size:28px;text-align:center;padding:12px;font-family:serif}.math{font-style:italic}.fields label{display:grid;gap:6px}.fields input,.fields select{font:inherit;width:100%;padding:7px;border:1px solid #aebaca;border-radius:5px;background:white;color:var(--ink)}.barrow{display:grid;grid-template-columns:125px minmax(0,1fr) 100px;align-items:center;gap:8px;margin:8px 0;font-size:13px}.track{background:#e1e9f2;height:13px;border-radius:4px;overflow:hidden}.bar{height:100%;background:#356eae;border-radius:4px}.gallery{display:grid;gap:8px}.photo-ref{background:#f0f4f8;border-radius:5px;padding:7px 10px}.note{border-left:3px solid #245ca2;background:#edf4fc;padding:10px 14px;font-size:14px}@media(max-width:600px){main{padding:24px 15px}.barrow{grid-template-columns:90px minmax(0,1fr) 70px;font-size:12px}.metrics b{font-size:20px}th,td{padding:6px}h2{font-size:20px}}</style></head><body><main><nav><a href="https://phonelear.github.io/">科研信息进展汇总</a> / <a href="https://phonelear.github.io/research-briefing/2026/12/index.html">2026年12月归档</a></nav>
+<h1>科研技术晨报｜2026-12-29（周二）</h1>
+<p><strong>本期重点：晶圆双面三维集成、JEDI单片像素束流望远镜、合肥先进光源建设及科研软件。</strong></p>
+<ul><li>检索截止：2026年12月29日08:30（北京时间，CERN当地01:30 CET）。</li><li>严格增量窗口：12月28日08:30—12月29日08:30；辅助窗口：此前72小时。</li><li>增量基线：已读取12月28日GitHub归档，并对照12月25—27日相关晨报。</li><li>本期为定时任务遗漏正文后的当日补做；检索在截止时刻之后开展，按来源发布时间过滤，日期或时区不明的条目不认定为严格增量。</li></ul>
+<h2>一、今日科研技术概览</h2>
+<p>本期尚未确认严格增量窗口内足以改变高能物理探测器ASIC选型、FPGA架构或读出接口的重大新工程成果。12月28日深圳大学发布微阵列生物传感器成果报道，但对应论文已于10月发表；国家核安全局转载HEPS验收消息，不代表新验收或新建设节点。Codex官方发布列表出现alpha.33及alpha.34预览版本，具体功能变化尚未核实。</p>
+<p>更值得深入阅读的三份历史技术资料分别来自CERN DRD3、北京大学IEDM成果及中国科大第四代光源研讨会。本期仅作专项补查，不把历史资料列为今日首次发布。</p>
+<div class="table-wrap"><table><thead><tr><th>方向</th><th>主要发现</th><th>性质</th></tr></thead><tbody><tr><td>探测器与DAQ</td><td>JEDI六平面OBELIX望远镜，BDAQcore与Constellation</td><td>12月17日报告，建设计划</td></tr><tr><td>高校微电子</td><td>双面CMOS与背面片上稳压器实验验证</td><td>12月21日北大报道，历史补查</td></tr><tr><td>同步辐射光源</td><td>HALF处于设备安装阶段，计划2028年秋试运行</td><td>12月11日报道，历史补查</td></tr><tr><td>微纳传感</td><td>4×4 SERS微阵列纸基芯片</td><td>12月28日报道，10月论文</td></tr><tr><td>科研软件</td><td>Codex 0.181.0-alpha.33/.34</td><td>预发布，时间边界及功能待核实</td></tr></tbody></table></div>
+<h2>二、CERN DRD3：JEDI新一代单片像素束流测试望远镜</h2>
+<p><strong>日期：2026-12-17｜CERN DRD3 WG5｜历史资料补查，项目提案。</strong></p>
+<p>JEDI（Joint Effort Demonstrator Inner tracker）由Belle II VTX合作组推进，目标是构建六平面束流望远镜，为升级径迹探测器的系统级验证提供平台。与12月27日已经介绍的OBELIX-1芯片本身不同，本期关注望远镜的多平面机械结构、触发、读出固件和上层软件组合。</p>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>报告所列参数或方案</th></tr></thead><tbody><tr><td>参考探测平面</td><td>6个，前后各3个</td></tr><tr><td>参考芯片</td><td>OBELIX-1，Tower 180 nm DMAPS</td></tr><tr><td>像素阵列与间距</td><td>464 × 896；33.04 µm</td></tr><tr><td>每芯片像素数</td><td>415,744（计算值）</td></tr><tr><td>电荷相关信息</td><td>7 bit ToT</td></tr><tr><td>击中时间标记</td><td>50–100 ns</td></tr><tr><td>读出方式</td><td>触发、连续、HitOr自触发</td></tr><tr><td>ROI触发</td><td>TTT（Track Trigger Transmission）输出</td></tr><tr><td>DAQ硬件</td><td>BDAQcore，配合AIDA TLU</td></tr><tr><td>运行控制与重建</td><td>Constellation；Corryvreckan</td></tr><tr><td>交付目标</td><td>2027年底，非已交付</td></tr></tbody></table></div>
+<p>每个传感器采用可拆卸液冷载体，两组参考平面之间的距离可以调整，待测器件（DUT）安装在可平移和旋转的平台上。机械定位、前端时钟、TLU触发、事件时间对齐与在线监视应一起设计，避免望远镜与被测读出系统之间出现无法匹配的事例。</p>
+<p>利用TTT输出形成感兴趣区域（ROI）触发，有望在测试时降低无效数据，但目前未核实该方案的触发效率、最大持续速率、空间分辨率或实际测试结果。首轮束流后的效率、位置分辨率及速率能力仍待测量。另有建设第二套DRD3 WG5公共基础设施的建议。</p>
+<p><strong>关注价值：高。</strong> 这一方案值得与现有VMM/SRS、FELIX或自研FPGA束测平台比较，重点是将传感器读出、统一时间戳、触发分发、运行控制、原始数据格式、重建接口拆解成可独立替换的模块。不必为每一种DUT重新开发完整DAQ。</p>
+<p>原始报告：<a href="https://indico.cern.ch/event/1646883/contributions/7393162/">JEDI: An OBELIX Beam Telescope</a>；<a href="https://indico.cern.ch/event/1646883/sessions/689329/">DRD3 WG5会议分会</a>。</p>
+<h2>三、高校微电子：北大晶圆双面三维集成与背面供电</h2>
+<h3>3.1 双面CMOS与片上稳压器</h3>
+<p><strong>日期：2026-12-21｜北京大学集成电路学院、IEDM 2026｜历史补查。</strong></p>
+<p>北大团队在先进FinFET基础上，将正面硅基晶体管与背面二维半导体器件结合，并采用晶圆键合、翻转和减薄工艺实现双面功能集成（F3D，Flip 3D）。IEDM的6-6号论文进行了双面CMOS逻辑功能验证；12-4号论文由北大与东南大学合作开展背面有源供电研究。</p>
+<div class="table-wrap"><table><thead><tr><th>研究项目</th><th>指标</th><th>证据属性</th></tr></thead><tbody><tr><td>双面CMOS</td><td>接触节距65 nm</td><td>实验验证</td></tr><tr><td>反相器</td><td>供电1 V时增益约23 V/V</td><td>实验验证</td></tr><tr><td>最低功能供电</td><td>0.2 V</td><td>实验验证</td></tr><tr><td>背面片上电压调节器（IVR）</td><td>6 V输入、0.72 V输出，约8:1</td><td>实验验证</td></tr><tr><td>背面DRAM系统</td><td>特定AI推理提速约25%、能耗降低约79%</td><td>初步仿真，非实测</td></tr></tbody></table></div>
+<p><strong>工程意义：</strong> 大面积像素探测芯片以及高密度混合信号ASIC面临供电网络压降、数字开关耦合、模拟前端噪声及散热约束。一种值得研究的未来路线是把部分电源管理、配置或存储功能从传感器正面转移到其他功能层，从而节约正面的布线面积。</p>
+<p>但这是通用先进集成研究，并未证明适用于粒子探测器或经过辐照验证。6 V至0.72 V的电压转换比也不能直接说明转换效率、输出纹波、负载瞬态或电流能力。应用前应取得上述数据以及工艺热预算、互连良率和辐照响应。</p>
+<p><strong>关注价值：高。</strong> 优先跟踪低热预算工艺、背面供电和细间距互连对混合信号ASIC的适用性。</p>
+<p>原始资料：<a href="https://ic.pku.edu.cn/xwdt/373811f0356e49cd9cea8b5a99d023b4.htm">北京大学集成电路学院官方报道</a>；<a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026技术议程</a>。</p>
+<h3>3.2 深圳大学：AI辅助侧流微阵列传感器</h3>
+<p><strong>报道：2026-12-28 17:30（校方页面时间）｜原论文在线：2026-10-07｜当日公开报道，历史科研成果。</strong></p>
+<p>团队采用表面增强拉曼散射（SERS）信号读出、4×4微阵列纸基芯片及深度学习处理，研究同一载体上三个炎症相关蛋白的多重定量检测。金纳米颗粒探针用于放大拉曼信号，不同位置的检测点与重复取样可用于提高分析一致性。论文还研究了将光谱信号作二维变换后用于分类和浓度预测的方法。</p>
+<p>从科研仪器角度，该研究说明微纳结构、光学传感、自动位置扫描、标准化取样和数字信号处理可以共同决定系统表现。它不是CMOS电子学ASIC，也不是当天新发表论文。未取得完整原始性能数据前，不宜推断其定量检测限、跨样本泛化能力及临床应用水平。</p>
+<p><strong>关注价值：中。</strong> 适合作为多通道光学传感与数据处理的交叉案例。</p>
+<p>原始资料：<a href="https://news.szu.edu.cn/info/1071/15705.htm">深圳大学新闻</a>；<a href="https://doi.org/10.1021/acs.analchem.6c05463">Analytical Chemistry原论文及DOI</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/43010407/">PubMed摘要</a>。</p>
+<h2>四、同步辐射光源：HALF建设及第四代光源共性技术</h2>
+<p><strong>日期：2026-12-11｜中国科大｜12月7—9日国际研讨会历史补查。</strong></p>
+<p>中国科大公开报道，合肥先进光源（HALF）正在安装设备，拟于2028年秋季进入试运行。该装置采用衍射极限储存环技术，储存环电子能量2.2 GeV，主要服务于软X射线实验。相对第三代光源的亮度及相干性百倍以上提升属于装置设计定位，不能作为已获得的实测结果。</p>
+<p>研讨会同时讨论了SLS 2.0、Diamond-II、SOLEIL、Elettra 2.0和PETRA IV等第四代光源的相关工作。具体到束线层面，较值得跟踪的是相干散射、软X射线相干成像、二维RIXS以及光学计量等技术。光源亮度、相干性改善只有在束线光学、机械稳定性、探测器和数据处理系统共同满足要求时，才能转化为用户实验能力。</p>
+<div class="table-wrap"><table><thead><tr><th>可跟踪的工程子系统</th><th>重点参数</th></tr></thead><tbody><tr><td>加速器与束流诊断</td><td>电子束位置分辨率、反馈带宽与长期稳定性</td></tr><tr><td>束线光学与计量</td><td>光斑位置漂移、能量分辨率、镜面误差</td></tr><tr><td>相干散射及成像</td><td>像素尺寸、帧率、动态范围、同步误差</td></tr><tr><td>光强监测</td><td>电流范围、低噪声、长期增益稳定性</td></tr><tr><td>科学数据系统</td><td>持续写入带宽、现场处理延迟、有效数据率</td></tr></tbody></table></div>
+<p><strong>与用户研究方向的关联：</strong> 建议针对HALF建设期持续搜集束流位置监测（BPM/XBPM）、低噪声电流测量、探测器读出、控制系统和数据格式等技术说明，优先追踪可参与研制和测试的具体子系统，而不仅是年度建设新闻。</p>
+<p>12月28日国家核安全局转载了HEPS于12月23日通过国家验收的消息。该事件已在12月28日及此前晨报报道，本期不重复列为新增。其他国际光源的严格增量窗口内未核实到可确认的工程更新；DESY直接访问受限，不能认为该设施没有新进展。</p>
+<p><strong>关注价值：高（HALF长期跟踪）。</strong></p>
+<p>原始资料：<a href="https://news.ustc.edu.cn/info/1048/97246.htm">中国科大国际研讨会报道</a>；<a href="https://www.nsrl.ustc.edu.cn/hfxjgy/list.htm">HALF官方介绍</a>；<a href="https://nnsa.mee.gov.cn/ywdt/hyzx/202612/t20261228_1192303.html">HEPS转载消息</a>。</p>
+<h2>五、FPGA、ASIC及科研软件更新</h2>
+<p>本期未确认AMD/Xilinx正式发布新器件或Vivado正式版本，以及FELIX、SRS/VMM的新接口变化。上述JEDI方案是读出系统应用案例，而不是AMD FPGA产品发布。</p>
+<p>GitHub Codex发布列表显示下列两项预览版本。页面未完整确认显示时区，因此不把二者均无条件计为严格24小时新增。</p>
+<div class="table-wrap"><table><thead><tr><th>版本</th><th>GitHub页面显示时间</th><th>提交短号</th></tr></thead><tbody><tr><td>0.181.0-alpha.33</td><td>12月28日 06:53</td><td>cc4a41c</td></tr><tr><td>0.181.0-alpha.34</td><td>12月28日 17:39</td><td>ca3330c</td></tr></tbody></table></div>
+<p>两项均标注为预发布，未取得完整变更清单及所有平台的安装验证结果。对科研工程应保持已验证的工具版本，尤其是在自动执行编译、测试、HTML写入和GitHub提交的流程中，不把发布记录或构建活动等同于功能已完成验收。</p>
+<p><strong>关注价值：中。</strong> 建议把任务完成的判定建立在生成文件真实存在、UTF-8回读和GitHub文件比对上，而不是仅依据任务返回状态。</p>
+<p>原始资料：<a href="https://github.com/openai/codex/releases">Codex官方Releases</a>。</p>
+<h2>六、固定科研来源核验及限制</h2>
+<div class="table-wrap"><table><thead><tr><th>来源</th><th>本期情况</th></tr></thead><tbody><tr><td>DRD1</td><td>检索到12月7—11日会议，未核实新增附件时间</td></tr><tr><td>DRD3</td><td>取得JEDI的12月17日报告说明，非当日新增</td></tr><tr><td>DRD7</td><td>返回12月4日DRD7.1.b既有会议等资料，未确认窗口内更新</td></tr><tr><td>PS/SPS Users Meeting、TWEPP、EP-ESE</td><td>组合检索未获可确认增量；独立附件核验不足</td></tr><tr><td>ATLAS、FELIX、SRS/VMM</td><td>未确认新接口、读出架构或测试结果</td></tr><tr><td>INFN、NA60+、DiCE、IHEP/HERD/CEPC/BESIII/CSNS</td><td>未核实相关当日新增工程成果</td></tr><tr><td>同步辐射光源</td><td>HEPS转载、HALF历史建设资料；其他光源覆盖不完整</td></tr><tr><td>高校微电子及微纳加工</td><td>北大历史报道、深圳大学当日公开报道；其他学校未确认新增</td></tr><tr><td>AMD/Xilinx、arXiv</td><td>未核实实质新增，arXiv未完成完整分类列表检查</td></tr><tr><td>Codex</td><td>官方预览版本列表已检查</td></tr></tbody></table></div>
+<p>本期为公开来源轻量检查与专项补查，未逐个完整核验所有内部技术仓库、GitLab提交记录或附件修订日志。不能将没有检得新增解释为没有更新。</p>
+<h2>七、今日最值得深入阅读的3份资料及技术趋势</h2>
+<ol><li><strong>JEDI束流望远镜</strong> — <a href="https://indico.cern.ch/event/1646883/contributions/7393162/">DRD3报告</a>。重点：OBELIX-1、BDAQcore、AIDA TLU、Constellation和Corryvreckan之间的工程接口；建议建立可复用的束测DAQ模块。</li><li><strong>晶圆双面三维集成</strong> — <a href="https://ic.pku.edu.cn/xwdt/373811f0356e49cd9cea8b5a99d023b4.htm">北大IEDM成果</a>。重点：正背面逻辑互连、低热预算工艺、背面供电的稳压器性能与混合信号ASIC适配条件。</li><li><strong>HALF第四代软X射线光源</strong> — <a href="https://news.ustc.edu.cn/info/1048/97246.htm">中国科大研讨会报告</a>。重点：束流诊断、相干光束线、精密光学与实验站数据采集的建设及后续验收节点。</li></ol>
+<p><strong>技术趋势：</strong> 从单器件指标导向走向系统协同验证：探测器、前端芯片、触发与DAQ、器件级集成、供电以及数据分析之间需要可追溯的接口和验收指标。对现阶段科研工作的建议是优先建立束测DAQ接口清单，并长期跟踪HALF仪器电子学相关建设进展。上述三项均为历史资料补查，不作为当日新成果数量。</p>
+<p>本期为12月29日补发，原定时任务及CERN专题周报保持不变。</p>
+</main></body></html>
