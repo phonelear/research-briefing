@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>科研技术晨报｜2026-12-30（周三）</title><style>:root{--ink:#172b44;--blue:#245ca2;--muted:#60748a;--line:#dce4ee}*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:var(--ink);font:16px/1.76 system-ui,-apple-system,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:auto;padding:42px 28px 70px;background:white}nav{font-size:14px;color:var(--muted)}h1{font-size:clamp(26px,4vw,36px);line-height:1.28;margin:22px 0 15px}h2{border-top:2px solid var(--blue);padding-top:18px;margin:36px 0 15px;font-size:23px}h3{font-size:19px;margin-top:24px;color:var(--blue)}p{margin:12px 0}a{color:var(--blue);overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;font-size:14px}th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}th{background:#e8f0fa}tr:nth-child(even){background:#f7f9fc}.table-wrap{overflow:auto;margin:18px 0}.panel,figure{border:1px solid var(--line);border-radius:12px;padding:18px;margin:16px 0;background:#fbfcfe}.panel p{margin:7px 0}.metrics,.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.metrics>div{background:#edf4fc;border-radius:8px;padding:12px}.metrics b{display:block;color:var(--blue);font-size:25px}small,.caption,figcaption{color:var(--muted);font-size:13px}figure svg{width:100%;height:auto;max-width:550px;display:block;margin:auto}figcaption{text-align:center}.formula{font-size:28px;text-align:center;padding:12px;font-family:serif}.math{font-style:italic}.fields label{display:grid;gap:6px}.fields input,.fields select{font:inherit;width:100%;padding:7px;border:1px solid #aebaca;border-radius:5px;background:white;color:var(--ink)}.barrow{display:grid;grid-template-columns:125px minmax(0,1fr) 100px;align-items:center;gap:8px;margin:8px 0;font-size:13px}.track{background:#e1e9f2;height:13px;border-radius:4px;overflow:hidden}.bar{height:100%;background:#356eae;border-radius:4px}.gallery{display:grid;gap:8px}.photo-ref{background:#f0f4f8;border-radius:5px;padding:7px 10px}.note{border-left:3px solid #245ca2;background:#edf4fc;padding:10px 14px;font-size:14px}@media(max-width:600px){main{padding:24px 15px}.barrow{grid-template-columns:90px minmax(0,1fr) 70px;font-size:12px}.metrics b{font-size:20px}th,td{padding:6px}h2{font-size:20px}}.slider-row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:12px 0}.slider-row input{grid-column:1/-1;width:100%;accent-color:#245ca2}button{font:inherit;border:1px solid #aebaca;border-radius:6px;padding:8px 14px;background:white;color:#245ca2;cursor:pointer;margin-top:12px}.formula{font-size:clamp(16px,3vw,26px);overflow-wrap:anywhere}code{font:0.9em monospace;background:#edf4fc;padding:2px 3px;border-radius:3px}</style></head><body><main><nav><a href="https://phonelear.github.io/">科研信息进展汇总</a> / <a href="https://phonelear.github.io/research-briefing/2026/12/index.html">2026年12月归档</a></nav>
+<h1>科研技术晨报｜2026-12-30（周三）</h1>
+<p><strong>本期重点：高精度4D径迹探测器、LATRIC读出ASIC、HERIS抗辐照SoC、FastRICH精密定时读出及科研软件。</strong></p>
+<p>检索截止：2026年12月30日08:30（北京时间，CERN当地01:30 CET）。</p>
+<p>严格增量窗口：12月29日08:30—12月30日08:30。辅助检索窗口为此前72小时。沿用本对话12月29日晨报作为内容去重基线。</p>
+<h2>一、今日科研技术概览</h2>
+<p>本期公开检索尚未确认严格增量窗口内足以改变探测器电子学器件选型或DAQ系统架构的重大新成果。</p>
+<p>值得进一步研究的是高能所PAIRS合作组在DRD3会议中介绍的LATRIC和HERIS芯片研发路线。这两款芯片分别涉及精密定时读出和抗辐照嵌入式处理，与探测器电子学未来的智能化、系统级集成有较强关联。</p>
+<div class="table-wrap"><table><thead><tr><th>研究方向</th><th>主要发现</th><th>信息性质</th></tr></thead><tbody><tr><td>前端ASIC</td><td>LATRIC高密度精密定时读出</td><td>12月15日历史补查</td></tr><tr><td>抗辐照SoC</td><td>HERIS RISC-V片上系统</td><td>12月15日历史补查</td></tr><tr><td>LHCb升级</td><td>FastRICH及亚100 ps精度电子学校准</td><td>近期工程需求线索</td></tr><tr><td>微纳加工</td><td>Universal-300FS CMP设备验证</td><td>12月28日报道</td></tr><tr><td>同步辐射光源</td><td>HEPS验收消息持续转载</td><td>已报道，不重复计入</td></tr><tr><td>科研软件</td><td>Codex终端复制及光标位置处理</td><td>12月28日代码提交</td></tr></tbody></table></div>
+<h2>二、高能所PAIRS：高精度4D径迹探测器与专用ASIC</h2>
+<p class="caption">报告日期：2026-12-15｜CERN DRD3 WG2｜历史资料补查</p>
+<p>高能所牵头的PAIRS合作组正在面向CEPC、FCC及其他磁谱仪实验，开展高精度4D径迹探测系统研究。研究范围不仅包括硅和碳化硅传感器，也包括前端电子学、数据采集、机械结构和冷却系统。</p>
+<p>其中值得特别关注的是LATRIC读出ASIC与HERIS抗辐照RISC-V SoC。</p>
+<div class="metrics"><div><small>AC-LGAD时间分辨率目标</small><b>优于40 ps</b></div><div><small>空间分辨率目标</small><b>约10 µm</b></div></div>
+<p>以上为研发目标，不应理解为完整探测器系统已经实现的实测性能。</p>
+<h3>2.1 LATRIC读出ASIC</h3>
+<p>LATRIC面向高精度、低功耗、高通道密度的探测器读出需求。</p>
+<p>对于AC-LGAD类探测器，前端电子学不仅需要提取信号到达时间，还需要保留多个电极的电荷或幅度信息，以便通过电荷共享实现空间位置重建。</p>
+<p>因此，系统设计需要同时考虑模拟前端噪声、定时抖动、通道一致性、电荷测量线性及多通道数据关联。</p>
+<h3>2.2 HERIS抗辐照RISC-V SoC</h3>
+<p>HERIS的研发方向包括动态前端配置、片上智能算法及数据处理。其价值在于探索将部分传统上由FPGA或后端计算机完成的功能集成至专用芯片。</p>
+<figure><svg viewBox="0 0 340 350" width="100%">
+    <rect x="95" y="10" width="150" height="44" rx="6" fill="#64748b" fill-opacity=".15" stroke="#64748b"/>
+    <text x="170" y="28" text-anchor="middle" font-size="12" fill="currentColor">AC-LGAD / SiC</text>
+    <text x="170" y="44" text-anchor="middle" font-size="11" fill="currentColor">粒子传感器</text>
+    <path d="M170 54 V76" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M166 70 L170 77 L174 70" fill="currentColor"/>
+    <rect x="65" y="78" width="210" height="65" rx="6" fill="#2563eb" fill-opacity=".09" stroke="#5282c5"/>
+    <text x="170" y="99" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">LATRIC ASIC</text>
+    <text x="170" y="117" text-anchor="middle" font-size="11" fill="currentColor">精密定时 · 模拟前端</text>
+    <text x="170" y="133" text-anchor="middle" font-size="11" fill="currentColor">低功耗 · 高密度读出</text>
+    <path d="M170 143 V172" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M166 166 L170 173 L174 166" fill="currentColor"/>
+    <rect x="65" y="174" width="210" height="72" rx="6" fill="#0d9488" fill-opacity=".09" stroke="#0d9488"/>
+    <text x="170" y="195" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">HERIS SoC</text>
+    <text x="170" y="214" text-anchor="middle" font-size="11" fill="currentColor">RISC-V · 动态配置</text>
+    <text x="170" y="231" text-anchor="middle" font-size="11" fill="currentColor">片上算法 · 数据处理</text>
+    <path d="M170 246 V275" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M166 269 L170 276 L174 269" fill="currentColor"/>
+    <rect x="95" y="277" width="150" height="46" rx="6" fill="#64748b" fill-opacity=".15" stroke="#64748b"/>
+    <text x="170" y="296" text-anchor="middle" font-size="12" fill="currentColor">后端 DAQ</text>
+    <text x="170" y="312" text-anchor="middle" font-size="11" fill="currentColor">数据传输与重建</text>
+  </svg><figcaption>根据研究方向绘制的概念性功能框图，并非PAIRS官方硬件连接图；具体芯片接口及拓扑尚待核实。</figcaption></figure>
+<h3>2.3 后续值得核实的工程指标</h3>
+<div class="table-wrap"><table><thead><tr><th>参数</th><th>LATRIC</th><th>HERIS</th></tr></thead><tbody><tr><td>CMOS工艺节点</td><td>待核实</td><td>待核实</td></tr><tr><td>通道数</td><td>待核实</td><td>不适用</td></tr><tr><td>前端噪声ENC</td><td>重点关注</td><td>不适用</td></tr><tr><td>TDC精度及线性</td><td>重点关注</td><td>待核实</td></tr><tr><td>单通道功耗</td><td>重点关注</td><td>不适用</td></tr><tr><td>处理器架构</td><td>不适用</td><td>RISC-V</td></tr><tr><td>TID、SEE测试结果</td><td>待核实</td><td>重点关注</td></tr><tr><td>片上数据处理</td><td>待核实</td><td>研发方向</td></tr><tr><td>流片及测试状态</td><td>待核实</td><td>待核实</td></tr></tbody></table></div>
+<p><strong>关注价值：高。</strong></p>
+<p>建议将LATRIC与LIGHT01、其他LGAD读出ASIC进行专项对照；将HERIS与抗辐照FPGA软核、Zynq硬核及专用RISC-V SoC进行架构比较。目前资料不足以进行定量性能排名。</p>
+<p>原始资料：<a href="https://indico.cern.ch/event/1646883/contributions/7394906/">Towards High-Precision 4D Tracking Systems at IHEP and the PAIRS Collaboration</a>。</p>
+<h2>三、LHCb RICH升级：FastRICH与亚100 ps电子学校准</h2>
+<p class="caption">公开工程需求线索：2026-12-22｜历史补查，非新测试结果</p>
+<p>LHCb计划在LS3期间更换RICH单光子探测模块，并引入具有精密时间测量能力的FastRICH读出芯片。</p>
+<p>近期公开招聘资料进一步反映了相关工程任务，包括单光子传感器表征、读出电子学校准、皮秒脉冲激光测试以及原位校准系统开发。资料提出亚100 ps精度的大规模电子学校准需求。</p>
+<p>需要特别区分的是，亚100 ps在该资料中属于校准工作要求，不能直接等同于FastRICH单通道TDC精度、单光子探测时间分辨率或整个RICH系统时间分辨率。</p>
+<h3>精密定时系统的误差分解</h3>
+<p>在各项误差近似独立的条件下，系统时间分辨率可以表示为：</p>
+<div class="formula">σ<sub>sys</sub><sup>2</sup> = σ<sub>sensor</sub><sup>2</sup> + σ<sub>FE</sub><sup>2</sup> + σ<sub>TDC</sub><sup>2</sup> + σ<sub>clock</sub><sup>2</sup> + σ<sub>cal</sub><sup>2</sup></div>
+<div class="table-wrap"><table><thead><tr><th>误差来源</th><th>主要影响因素</th></tr></thead><tbody><tr><td>传感器</td><td>单光子渡越时间涨落</td></tr><tr><td>模拟前端</td><td>噪声、信号斜率、时间游走</td></tr><tr><td>TDC</td><td>量化误差、DNL、INL及抖动</td></tr><tr><td>时钟</td><td>相位噪声、分发及同步误差</td></tr><tr><td>校准</td><td>通道延迟差、温漂、校准光路差异</td></tr></tbody></table></div>
+<p>例如，仅作为工程计算示例，假设五项误差分别为60、30、20、15和25 ps RMS，则总时间分辨率约为：</p>
+<section class="panel" id="calc"><p class="caption">精密定时系统误差预算计算器（非FastRICH实测数据）</p><div class="metrics"><div><b id="total">75.8 ps RMS</b></div></div><div class="slider-row"><label for="err0">传感器</label><output id="out0">60 ps</output><input id="err0" type="range" min="0" max="150" step="5" value="60"></div><div class="slider-row"><label for="err1">模拟前端</label><output id="out1">30 ps</output><input id="err1" type="range" min="0" max="150" step="5" value="30"></div><div class="slider-row"><label for="err2">TDC</label><output id="out2">20 ps</output><input id="err2" type="range" min="0" max="150" step="5" value="20"></div><div class="slider-row"><label for="err3">时钟</label><output id="out3">15 ps</output><input id="err3" type="range" min="0" max="150" step="5" value="15"></div><div class="slider-row"><label for="err4">校准</label><output id="out4">25 ps</output><input id="err4" type="range" min="0" max="150" step="5" value="25"></div><p class="caption">各项误差方差占比</p><div class="barrow"><span>传感器</span><div class="track"><div class="bar" id="bar0"></div></div><span id="pct0"></span></div><div class="barrow"><span>模拟前端</span><div class="track"><div class="bar" id="bar1"></div></div><span id="pct1"></span></div><div class="barrow"><span>TDC</span><div class="track"><div class="bar" id="bar2"></div></div><span id="pct2"></span></div><div class="barrow"><span>时钟</span><div class="track"><div class="bar" id="bar3"></div></div><span id="pct3"></span></div><div class="barrow"><span>校准</span><div class="track"><div class="bar" id="bar4"></div></div><span id="pct4"></span></div><button type="button" id="reset">恢复示例参数</button></section>
+<p><strong>关注价值：高。</strong></p>
+<p>对于精密定时ASIC研究，除了提高甄别器和TDC自身性能，还应同步建设可重复的激光测试、通道校准及温度稳定性测试平台。</p>
+<p>参考来源：<a href="https://jobs.rks.ch/fr/emploi/rich-detector-physicist-ep-lcb-dp-2026-197-grap-9639a1802a35/">CERN RICH升级相关工程岗位说明</a>（招聘信息转载，尚非正式技术报告）。</p>
+<h2>四、微纳加工与先进封装</h2>
+<h3>4.1 华海清科CMP设备先进制程验证</h3>
+<p class="caption">报道日期：2026-12-28｜SEMI China｜72小时辅助窗口</p>
+<p>SEMI China报道，华海清科Universal-300FS化学机械抛光（CMP）设备通过多个客户端的先进制程验证。</p>
+<p>CMP是晶圆制造与先进封装的重要工艺环节，与多层金属互连、晶圆表面平坦化、键合前表面处理等技术密切相关。</p>
+<p>对于粒子探测器，值得长期关注的不是单一设备的市场进展，而是相关工艺能否满足大面积传感器、混合像素芯片、晶圆级键合及三维集成所要求的平坦度和工艺一致性。</p>
+<p>目前尚未取得该设备的去除速率、片内均匀性、表面粗糙度及具体适用工艺层数据，不能据此认定其已经满足上述探测器制造要求。</p>
+<p><strong>关注价值：中。</strong></p>
+<p>来源：<a href="https://www.semi.org.cn/daily_news_list.html?read=273">SEMI China每日要闻</a>。</p>
+<h3>4.2 高校微电子学院监测</h3>
+<p>本期检索到中国科大集成电路学院12月28日发布的校企交流活动报道，但不涉及新的芯片流片、器件实测或微纳加工技术突破，因此不纳入技术成果清单。</p>
+<p>清华、北大、复旦、上海交大、浙江大学等高校本期未检得可确认的严格增量科研成果，独立实验室及论文数据库覆盖仍不充分。</p>
+<h2>五、同步辐射光源及束线仪器</h2>
+<h3>5.1 HEPS</h3>
+<p>12月23日通过国家验收的HEPS仍是近期国内同步辐射领域的重要工程节点。12月28日及之后检索返回的相关消息主要为既有报道，不重复计为新进展。</p>
+<p>下一阶段建议重点关注正式开放后的线站技术指标、用户实验数据及新一批束线建设，而非继续跟踪重复的验收新闻。</p>
+<h3>5.2 合肥光源HLS与合肥先进光源HALF</h3>
+<p>本期未确认新的HALF设备安装或调试里程碑。</p>
+<p>为后续区分两个装置的研究进展，补充现有合肥光源HLS的官方基础参数：</p>
+<div class="table-wrap"><table><thead><tr><th>参数</th><th>HLS</th></tr></thead><tbody><tr><td>储存环电子能量</td><td>800 MeV</td></tr><tr><td>储存环周长</td><td>66 m</td></tr><tr><td>直线加速器长度</td><td>76 m</td></tr><tr><td>注入输运线长度</td><td>88 m</td></tr><tr><td>插入元件</td><td>5台</td></tr><tr><td>弯转磁铁特征波长</td><td>24 Å</td></tr></tbody></table></div>
+<p>以上属于装置基础资料，不是12月30日新增建设成果。</p>
+<p>原始资料：<a href="https://www.nsrl.ustc.edu.cn/dkxzz_home/list.htm">国家同步辐射实验室——合肥光源</a>。</p>
+<h3>5.3 国际光源</h3>
+<p>ESRF、APS、Diamond、DESY PETRA、MAX IV及SPring-8等方向，本期公开组合检索未返回可确认的严格增量工程成果。尚未完成所有设施的独立新闻、束线报告及论文列表核验。</p>
+<h2>六、FPGA、ASIC及科研软件</h2>
+<h3>Codex主分支代码更新</h3>
+<p class="caption">提交日期：2026-12-28｜GitHub官方代码仓库｜辅助窗口</p>
+<div class="table-wrap"><table><thead><tr><th>更新内容</th><th>提交短号</th></tr></thead><tbody><tr><td>TUI基础布局支持Command+C复制选区</td><td><code>cfbdbdc</code></td></tr><tr><td>延迟到达的<code>/rename</code>建议不改变当前光标位置</td><td><code>8eb11e4</code></td></tr></tbody></table></div>
+<p>上述修改主要涉及终端交互体验，而非模型推理性能、FPGA开发能力或自动化文件生成能力。尚未确认其进入哪个正式发行版本。</p>
+<p>此前已经报道的0.181.0-alpha.33和alpha.34不再重复列为新增。</p>
+<p><strong>关注价值：一般。</strong> 本期没有足够证据表明需要调整当前科研软件工作流程。</p>
+<p>原始资料：<a href="https://github.com/openai/codex/commits">Codex主分支提交记录</a>、<a href="https://github.com/openai/codex/releases">正式及预览版本列表</a>。</p>
+<h2>七、固定来源核验情况</h2>
+<div class="table-wrap"><table><thead><tr><th>来源或研究方向</th><th>本期检索结果</th></tr></thead><tbody><tr><td>CERN DRD1、DRD7</td><td>组合检索未确认实质新增</td></tr><tr><td>CERN DRD3</td><td>补查PAIRS、LATRIC及HERIS</td></tr><tr><td>TWEPP、EP-ESE</td><td>未确认新增，独立附件核验不足</td></tr><tr><td>PS/SPS Users Meeting</td><td>未确认新报告</td></tr><tr><td>ATLAS Phase-II</td><td>已报道的TGC升级信息，不重复收录</td></tr><tr><td>LHCb</td><td>FastRICH工程需求补查</td></tr><tr><td>FELIX、SRS/VMM</td><td>未确认新接口或固件版本</td></tr><tr><td>INFN、NA60+、DiCE</td><td>未检得可确认增量</td></tr><tr><td>IHEP、CEPC、HERD</td><td>PAIRS历史报告补查</td></tr><tr><td>BESIII、CSNS</td><td>未检得可确认增量</td></tr><tr><td>AMD/Xilinx FPGA</td><td>未确认新器件或正式软件发布</td></tr><tr><td>同步辐射光源</td><td>HEPS去重、HLS基础资料补充</td></tr><tr><td>高校微电子及微纳加工</td><td>CMP设备验证线索</td></tr><tr><td>ChatGPT/Codex</td><td>Codex代码提交补查</td></tr></tbody></table></div>
+<p>本期执行了公开网络检索，但未完成全部固定来源的独立附件、内部代码仓库及修订日志核验。因此，未检得新增不代表相关项目没有更新。</p>
+<h2>八、今日最值得深入阅读的3份资料</h2>
+<div class="table-wrap"><table><thead><tr><th>优先级</th><th>资料</th><th>建议阅读重点</th></tr></thead><tbody><tr><td>1</td><td><a href="https://indico.cern.ch/event/1646883/contributions/7394906/">IHEP与PAIRS的4D径迹探测器报告</a></td><td>LATRIC、HERIS、AC-LGAD及系统集成</td></tr><tr><td>2</td><td><a href="https://indico.cern.ch/event/1646883/contributions/7394911/">LIGHT01首片测试与Ti-LGAD集成</a></td><td>28 nm CMOS、64通道、约20 ps独立TDC初测抖动；作为既有资料对照</td></tr><tr><td>3</td><td><a href="https://home.cern/science/long-shutdown-3">CERN LS3工程进展</a></td><td>探测器升级、安装、系统集成及commissioning</td></tr></tbody></table></div>
+<h2>九、技术趋势与后续研究建议</h2>
+<p>当前值得持续跟踪的技术方向，是从传统的模拟前端ASIC向具有精密测量、动态配置、片上计算和数据处理能力的集成读出系统发展。</p>
+<figure><svg viewBox="0 0 330 230" width="100%" role="img" aria-label="探测器电子学系统功能分层及集成方向"><rect x="15" y="8" width="300" height="46" rx="5" fill="#5282c5" fill-opacity="0.06" stroke="#5282c5"/><text x="165" y="26" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">第一层：传感器与模拟前端</text><text x="165" y="43" text-anchor="middle" font-size="10" fill="currentColor">电荷测量 · 低噪声 · 信号放大</text><path d="M165 54 v9" stroke="#64748b" stroke-width="1.5"/><rect x="23" y="64" width="284" height="46" rx="5" fill="#5282c5" fill-opacity="0.105" stroke="#5282c5"/><text x="165" y="82" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">第二层：精密数字测量</text><text x="165" y="99" text-anchor="middle" font-size="10" fill="currentColor">ADC · TDC · 时间戳</text><path d="M165 110 v9" stroke="#64748b" stroke-width="1.5"/><rect x="31" y="120" width="268" height="46" rx="5" fill="#5282c5" fill-opacity="0.15" stroke="#5282c5"/><text x="165" y="138" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">第三层：片上处理</text><text x="165" y="155" text-anchor="middle" font-size="10" fill="currentColor">RISC-V · 配置 · 数据筛选</text><path d="M165 166 v9" stroke="#64748b" stroke-width="1.5"/><rect x="39" y="176" width="252" height="46" rx="5" fill="#5282c5" fill-opacity="0.195" stroke="#5282c5"/><text x="165" y="194" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">第四层：系统级DAQ</text><text x="165" y="211" text-anchor="middle" font-size="10" fill="currentColor">高速链路 · FPGA · 在线重建</text></svg><figcaption>探测器电子学系统功能分层及集成方向</figcaption></figure>
+<p>结合目前关注的精密定时ASIC、FPGA抗辐照设计及探测器读出系统研究，LATRIC与HERIS值得纳入长期专题跟踪。重点比较其工艺选择、功耗、辐照耐受性、片上处理能力以及与后端FPGA之间的功能划分。</p>
+<hr>
+<h2>十、今日交付状态</h2>
+<p>（以下为晨报初次生成时的状态记录；本次补发的实际结果以附件及GitHub回读核验为准。）</p>
+<div class="table-wrap"><table><thead><tr><th>交付项目</th><th>状态</th></tr></thead><tbody><tr><td>公开资料检索</td><td>已执行</td></tr><tr><td>晨报正文</td><td>已完成</td></tr><tr><td>增量与历史资料区分</td><td>已完成</td></tr><tr><td>UTF-8 HTML附件</td><td>未完成</td></tr><tr><td>GitHub原文件上传</td><td>未完成</td></tr><tr><td>12月月度索引更新</td><td>未完成</td></tr><tr><td>GitHub Pages部署</td><td>未完成</td></tr></tbody></table></div>
+<p>本期未实际完成文件写入及GitHub提交，因此不提供未经验证的附件下载链接，也不将本期标记为完整交付。上述正文中已收录的资料应纳入后续去重基线。</p>
+<p>既有归档入口：</p>
+<ul><li><a href="https://phonelear.github.io/research-briefing/2026/12/index.html">2026年12月科研技术晨报</a></li><li><a href="https://phonelear.github.io/">科研信息进展汇总首页</a></li></ul>
+<p>原Work任务及CERN专题周报任务未作修改。</p>
+<p class="note">归档说明：保留原晨报10章正文、表格、公式、两幅技术示意图及可交互计算器；原平台专用引用标记未导出，正文中明确列出的原始资料链接全部保留。第十章记录原始交付状态。</p></main><script>const initial=[60,30,20,15,25];const el=id=>document.getElementById(id);function update(){const v=initial.map((_,i)=>Number(el('err'+i).value));const sum=v.reduce((s,x)=>s+x*x,0);el('total').textContent=Math.sqrt(sum).toFixed(1)+' ps RMS';v.forEach((x,i)=>{el('out'+i).textContent=x+' ps';const p=sum?100*x*x/sum:0;el('bar'+i).style.width=p+'%';el('pct'+i).textContent=p.toFixed(1)+'%'})}initial.forEach((_,i)=>el('err'+i).addEventListener('input',update));el('reset').addEventListener('click',()=>{initial.forEach((x,i)=>el('err'+i).value=x);update()});update();</script></body></html>
